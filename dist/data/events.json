@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-04T09:08:51+00:00",
+  "generatedAt": "2026-11-16T08:16:08+00:00",
   "coverage": "partial",
   "sources": [
     {
@@ -8,7 +8,7 @@
       "name": "Trke Srbija",
       "url": "https://trkesrbija.rs/kalendar",
       "status": "partial",
-      "fetchedAt": "2026-11-04T09:08:51+00:00",
+      "fetchedAt": "2026-11-16T08:16:08+00:00",
       "count": 295
     },
     {
@@ -16,7 +16,7 @@
       "name": "Trčanje.hr",
       "url": "https://www.trcanje.hr/kalendar-utrka/",
       "status": "ok",
-      "fetchedAt": "2026-11-04T09:08:51+00:00",
+      "fetchedAt": "2026-11-16T08:16:08+00:00",
       "count": 330
     },
     {
@@ -24,7 +24,7 @@
       "name": "Montenegro Running Calendar",
       "url": "https://runningkalender.vercel.app/",
       "status": "ok",
-      "fetchedAt": "2026-11-04T09:08:51+00:00",
+      "fetchedAt": "2026-11-16T08:16:08+00:00",
       "count": 29
     },
     {
@@ -52,10 +52,34 @@
       "count": 1
     },
     {
+      "id": "vtl-grgurevci-2026",
+      "name": "Na tragu Bizona Trejl — 7. kolo VTL · организатор / регистрация",
+      "url": "https://www.serbiarun.rs/2026/7-kolo-vtl-grgurevci-na-tragu-bizona-trejl",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
+      "status": "manual",
+      "count": 1
+    },
+    {
       "id": "boka",
       "name": "Boka Marathon · организатор",
       "url": "https://bokamarathon.com/en/",
       "checkedAt": "2026-09-17T18:32:02+00:00",
+      "status": "manual",
+      "count": 1
+    },
+    {
+      "id": "rcn-registration",
+      "name": "Организатор / регистрация",
+      "url": "https://www.trkesrbija.rs/dogadjaji/all-in-one-novogodisnja-trka-rcn",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
+      "status": "manual",
+      "count": 1
+    },
+    {
+      "id": "mrazaton",
+      "name": "Организатор / регистрация",
+      "url": "https://novogodisnjimrazaton.com/",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -95,7 +119,7 @@
       "id": "tirana-2026",
       "name": "Tirana Marathon · организатор",
       "url": "https://www.tiranamarathon.com/en",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -207,7 +231,7 @@
       "id": "split-marathon",
       "name": "Split Marathon · организатор",
       "url": "https://splitmarathon.com/maraton/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -215,7 +239,7 @@
       "id": "mostar-run",
       "name": "Mostar Run · организатор",
       "url": "https://mostar.run/en/races/half-marathon/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -231,7 +255,7 @@
       "id": "dromeis-evias",
       "name": "Dromeis Evias · организатор",
       "url": "https://dromeisevias.gr/en/homeen-2/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -239,7 +263,7 @@
       "id": "istria-utmb",
       "name": "Istria 100 by UTMB · расписание",
       "url": "https://istria.utmb.world/races-runners/other-information/FAQ",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -247,7 +271,7 @@
       "id": "du-motion",
       "name": "Du Motion · полумарафон",
       "url": "https://du-motion.com/races/half-marathon",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -271,7 +295,7 @@
       "id": "bucovina-utmb",
       "name": "Bucovina Ultra Rocks by UTMB · организатор",
       "url": "https://bucovina.utmb.world/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -279,7 +303,7 @@
       "id": "boka-bay-trail-2027",
       "name": "Boka Bay Trail 2027 · организатор",
       "url": "https://live.3hercegnovi.me/event/BBT27/register",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -287,7 +311,7 @@
       "id": "fruskogorski-maraton-2027",
       "name": "50. Fruškogorski maraton · организатор",
       "url": "https://www.fruskogorski-maraton.com/en/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -295,7 +319,7 @@
       "id": "serres-circuit-run-2027",
       "name": "Serres Circuit Run 2027 · организатор",
       "url": "https://serrescircuitrun.gr/en/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -311,7 +335,7 @@
       "id": "ultraswim-montenegro-2027",
       "name": "UltraSwim 33.3 Montenegro 2027 · организатор",
       "url": "https://ultraswim333.com/editions/montenegro-2027",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -319,7 +343,7 @@
       "id": "ultraswim-greece-milos-2027",
       "name": "UltraSwim 33.3 Milos 2027 · организатор",
       "url": "https://ultraswim333.com/editions/greece-milos-2027",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -327,7 +351,7 @@
       "id": "ultraswim-greece-skopelos-2027",
       "name": "UltraSwim 33.3 Skopelos 2027 · организатор",
       "url": "https://ultraswim333.com/editions/greece-skopelos-2027",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -335,7 +359,7 @@
       "id": "ostroski-half-2027",
       "name": "10. Ostroški polumaraton · организатор / регистрация",
       "url": "https://trka.rs/events/954-10-ostro%C5%A1ki-polumaraton/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -351,7 +375,7 @@
       "id": "divca-winter-2027",
       "name": "Divča Winter Trail · организатор / регистрация",
       "url": "https://trka.rs/events/958-divca-winter-trail/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -359,7 +383,7 @@
       "id": "jablanik-trail-2027",
       "name": "Jablanik Trail · организатор / регистрация",
       "url": "https://trka.rs/events/959-jablanik-trail/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -367,7 +391,7 @@
       "id": "gradac-vidra-2027",
       "name": "Gradac Vidra Trail · организатор / регистрация",
       "url": "https://trka.rs/events/960-gradac-vidra-trail/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -375,7 +399,7 @@
       "id": "sova-night-2027",
       "name": "Sova Night Trail · организатор / регистрация",
       "url": "https://trka.rs/events/961-sova-night-trail/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -383,7 +407,7 @@
       "id": "gradac-night-2027",
       "name": "Gradac Night Trail · организатор / регистрация",
       "url": "https://trka.rs/events/963-gradac-night-trail/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -391,7 +415,7 @@
       "id": "divca-trail-2027",
       "name": "Divča Trail · организатор / регистрация",
       "url": "https://trka.rs/events/964-divca-trail/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -399,7 +423,7 @@
       "id": "tornik-race-2027",
       "name": "3. Tornik Race · организатор / регистрация",
       "url": "https://trka.rs/events/969-3-tornik-race/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -407,7 +431,7 @@
       "id": "zimski-half-novi-sad-2026",
       "name": "10. Memorijal prof. dr Franja Fratrić — 24. Zimski polumaraton · организатор / регистрация",
       "url": "https://trka.rs/events/971-10-memorijal-prof-dr-franja-fratri%C4%87-24-zimski-polu/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -415,7 +439,7 @@
       "id": "epic-petrovaradin-night-2027",
       "name": "Serbia Epic Petrovaradin Night Trail · организатор / регистрация",
       "url": "https://trka.rs/events/974-serbia-epic-petrovaradin-night-trail/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -423,7 +447,7 @@
       "id": "epic-mionica-2027",
       "name": "Serbia Epic Hero #2 Mionica · организатор / регистрация",
       "url": "https://trka.rs/events/975-serbia-epic-hero-2-mionica/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -431,7 +455,7 @@
       "id": "epic-vrnjacka-banja-2027",
       "name": "Serbia Epic Hero #1 Vrnjačka Banja · организатор / регистрация",
       "url": "https://trka.rs/events/976-serbia-epic-hero-1-vrnja%C4%8Dka-banja/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -439,7 +463,7 @@
       "id": "onerun-belgrade-2027",
       "name": "OneRun 2027 · организатор / регистрация",
       "url": "https://trka.rs/events/977-onerun-2027/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -447,7 +471,7 @@
       "id": "epic-zlatibor-2027",
       "name": "Serbia Epic Hero #4 Zlatibor · организатор / регистрация",
       "url": "https://trka.rs/events/979-serbia-epic-hero-4-zlatibor/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -455,7 +479,7 @@
       "id": "bucharest-marathon-2027",
       "name": "Raiffeisen Bank Bucharest Marathon 2027 · организатор / регистрация",
       "url": "https://bucharest-marathon.com/en/info-bim-2/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -463,7 +487,7 @@
       "id": "ljubljana-marathon-2027",
       "name": "NLB 31. Ljubljana Marathon · организатор / регистрация",
       "url": "https://ljubljanamarathon.si/en/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -471,7 +495,7 @@
       "id": "business-run-belgrade-2027",
       "name": "Serbia Business Run & Walk — Beograd 2027 · организатор / регистрация",
       "url": "https://serbiabusinessrun.com/beograd/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -479,7 +503,7 @@
       "id": "istria300-2027",
       "name": "Istria300 2027 · организатор / регистрация",
       "url": "https://www.istria300.com/i300/faq/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -487,7 +511,7 @@
       "id": "porecki-delfin-2027",
       "name": "26. Porečki delfin · организатор / регистрация",
       "url": "https://www.poreckidelfin.com/info",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -495,7 +519,7 @@
       "id": "julian-alps-utmb-2027",
       "name": "Julian Alps Trail Run by UTMB 2027 · организатор / регистрация",
       "url": "https://julianalps.utmb.world/registration",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -503,7 +527,7 @@
       "id": "usce-new-year-2026",
       "name": "Ušće Novogodišnja trka 2026 · организатор / регистрация",
       "url": "https://bgdmarathon.org/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -511,7 +535,7 @@
       "id": "skopje-marathon-2027",
       "name": "Wizz Air Skopje Marathon 2027 · организатор / регистрация",
       "url": "https://prijavi.skopskimaraton.mk/en/events/wizz-air-skopski-maraton-2027/register",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -519,7 +543,7 @@
       "id": "sri-chinmoy-skopje-2027",
       "name": "28th Sri Chinmoy Marathon 2027 · организатор / регистрация",
       "url": "https://mk.srichinmoyraces.org/scm-skopje",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -527,7 +551,7 @@
       "id": "halkeco-skopje-2027",
       "name": "HalkEco Skopje Run 10K 2027 · организатор / регистрация",
       "url": "https://prijavi.skopskimaraton.mk/en/events/halkeco-skopje-trca-10k-2027/register",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -535,7 +559,7 @@
       "id": "ljubinje-5k-2027",
       "name": "Ljubinje 5K 2027 · организатор / регистрация",
       "url": "https://www.serbiarun.rs/2027/ljubinje-5k-2027",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -543,7 +567,7 @@
       "id": "it09-jarkovci-2027",
       "name": "IT09 — Ko je smestio Zeki trejleru · организатор / регистрация",
       "url": "https://www.serbiarun.rs/2027/it09",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -551,7 +575,7 @@
       "id": "ironman-porec-2027",
       "name": "Plava Laguna IRONMAN 70.3 Poreč 2027 · официальный анонс / регистрация",
       "url": "https://www.ironman.com/im703-croatia",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -559,7 +583,7 @@
       "id": "ironman-belgrade-2027",
       "name": "IRONMAN 70.3 Belgrade 2027 · официальный анонс / регистрация",
       "url": "https://www.ironman.com/races/im703-belgrade",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -567,7 +591,7 @@
       "id": "sencanski-half-2027",
       "name": "2. Senćanski polumaraton · официальный анонс / регистрация",
       "url": "https://trka.rs/events/983-2-sencanski-polumaraton/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -575,7 +599,7 @@
       "id": "sofia-marathon-2027",
       "name": "Wizz Air Sofia Marathon 2027 · официальный анонс / регистрация",
       "url": "https://sofia2018.bg/2026/10/08/%D0%BE%D1%81%D0%B5%D0%BC-%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B8-%D0%BE%D1%82%D0%BA%D1%80%D0%B8%D0%B2%D0%B0%D1%82-43-%D1%82%D0%B8%D1%8F-wizz-air-sofia-marathon/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -583,7 +607,7 @@
       "id": "plava-laguna-half-2027",
       "name": "Plava Laguna Polumaraton 2027 · официальный анонс / регистрация",
       "url": "https://www.plavalaguna.com/hr/istrazite/eventi/plava-laguna-polumaraton/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -639,7 +663,7 @@
       "id": "durmitor-100k-2027",
       "name": "Durmitor Trail 100K — Sinjajevina–Durmitor · анонс / регистрация",
       "url": "https://www.durmitortrail.run/en/race/100km-durmitor-trail",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -647,7 +671,7 @@
       "id": "durmitor-50k-2027",
       "name": "Durmitor Trail 50K · анонс / регистрация",
       "url": "https://www.durmitortrail.run/en/race/50km-durmitor-trail",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -655,7 +679,7 @@
       "id": "busteni-ultra-2027",
       "name": "Bușteni Ultra Race 2027 · анонс / регистрация",
       "url": "https://busteniultrarace.ro/en/registration/",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -663,7 +687,7 @@
       "id": "orange-day-banja-luka-2026",
       "name": "Orange Day Family Run 2026 · анонс / регистрация",
       "url": "https://ontime-timing.com/?p=2977",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -671,7 +695,7 @@
       "id": "advent-sarajevo-2026",
       "name": "Advent Run Sarajevo 2026 · анонс / регистрация",
       "url": "https://ontime-timing.com/?p=2440",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -679,7 +703,7 @@
       "id": "unusual-marathon-2027",
       "name": "Unusual Marathon 2027 · анонс / регистрация",
       "url": "https://ontime-timing.com/?p=2450",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -687,7 +711,7 @@
       "id": "tesanj-5k-2027",
       "name": "3. Gradska trka Tešanj 5K 2027 · анонс / регистрация",
       "url": "https://ontime-timing.com/?p=2837",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -695,7 +719,7 @@
       "id": "sarajevo-marathon-2027",
       "name": "Sarajevo Marathon 2027 · анонс / регистрация",
       "url": "https://ontime-timing.com/?p=2455",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -703,7 +727,7 @@
       "id": "jajce-triathlon-2027",
       "name": "Jajce Triathlon Challenge 2027 · анонс / регистрация",
       "url": "https://ontime-timing.com/?p=2773",
-      "checkedAt": "2026-11-03T19:56:24+00:00",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
       "status": "manual",
       "count": 1
     },
@@ -730,6 +754,166 @@
       "checkedAt": "2026-11-03T19:56:24+00:00",
       "status": "manual",
       "count": 1
+    },
+    {
+      "id": "resolution-run-2026",
+      "name": "4. Resolution Run Kalemegdan · организатор / регистрация",
+      "url": "https://resolution-run.com/",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
+      "status": "manual",
+      "count": 1
+    },
+    {
+      "id": "forza-18k-2026",
+      "name": "Forza Crew 18K — совместный трейловый выход · организатор / регистрация",
+      "url": "https://trka.rs/events/995-3-forza-crew-18k/",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
+      "status": "manual",
+      "count": 1
+    },
+    {
+      "id": "forza-15k-2026",
+      "name": "Forza Crew 15K — совместный трейловый выход · организатор / регистрация",
+      "url": "https://trka.rs/events/996-4-forza-crew-15k/",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
+      "status": "manual",
+      "count": 1
+    },
+    {
+      "id": "timok-run-za-lazu-2026",
+      "name": "Timok Run za Lazu · организатор / регистрация",
+      "url": "https://trka.rs/events/994-timok-run-za-lazu/",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
+      "status": "manual",
+      "count": 1
+    },
+    {
+      "id": "babe-trail-2026",
+      "name": "Babe Trail · организатор / регистрация",
+      "url": "https://trka.rs/events/997-babe-trail/",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
+      "status": "manual",
+      "count": 1
+    },
+    {
+      "id": "love-run-belgrade-2027",
+      "name": "Love Run Beograd 2027 · организатор / регистрация",
+      "url": "https://runtrace.net/loverun2027",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
+      "status": "manual",
+      "count": 1
+    },
+    {
+      "id": "kablar-skyrace-2027",
+      "name": "Kablar Skyrace 2027 · организатор / регистрация",
+      "url": "https://myrace.rs/eventzs/2027-04-03-kablar-skyrace-2027/",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
+      "status": "manual",
+      "count": 1
+    },
+    {
+      "id": "first-challenge-run-2027",
+      "name": "First Challenge Run 7.7 2027 · организатор / регистрация",
+      "url": "https://myrace.rs/eventzs/2027-05-09-first-challenge-run-7-7-2027/",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
+      "status": "manual",
+      "count": 1
+    },
+    {
+      "id": "tara-ultra-trail-2027",
+      "name": "Tara Ultra Trail 2027 · организатор / регистрация",
+      "url": "https://taraultratrail.rs/cesta-pitanja/",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
+      "status": "manual",
+      "count": 1
+    },
+    {
+      "id": "sumarice-2027",
+      "name": "Trka kroz Šumarice 2027 · организатор / регистрация",
+      "url": "https://myrace.rs/eventzs/2027-08-22-trka-kroz-sumarice/",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
+      "status": "manual",
+      "count": 1
+    },
+    {
+      "id": "gledic-ultra-2027",
+      "name": "Gledić Ultra Trejl 2027 · организатор / регистрация",
+      "url": "https://myrace.rs/eventzs/2027-10-30-gledic-ultra-trejl/",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
+      "status": "manual",
+      "count": 1
+    },
+    {
+      "id": "vtl-debeljaca-2026",
+      "name": "Vetrenjača Trejl — 8. kolo VTL · организатор / регистрация",
+      "url": "https://www.serbiarun.rs/2026/8-kolo-vtl-debeljaca-vetrenjaca-trejl",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
+      "status": "manual",
+      "count": 1
+    },
+    {
+      "id": "split-night-half-2027",
+      "name": "Split Night Half 2027 · организатор / регистрация",
+      "url": "https://splitmarathon.com/split-night-half/",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
+      "status": "manual",
+      "count": 1
+    },
+    {
+      "id": "bike-odyssey-2027",
+      "name": "Bike Odyssey 2027 · организатор / регистрация",
+      "url": "https://bikeodyssey.gr/en/",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
+      "status": "manual",
+      "count": 1
+    },
+    {
+      "id": "blacklake-xtri-2027",
+      "name": "BLACKLAKE Xtreme Triathlon 2027 · организатор / регистрация",
+      "url": "https://blackxtri.com/",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
+      "status": "manual",
+      "count": 1
+    },
+    {
+      "id": "triman-olympic-2027",
+      "name": "TRIMAN 51.5 Olympic Triathlon 2027 · организатор / регистрация",
+      "url": "https://triman.gr/triman-51-5/",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
+      "status": "manual",
+      "count": 1
+    },
+    {
+      "id": "banjaluka-half-2027",
+      "name": "NLB RMC Banjaluka polumaraton 2027 · организатор / регистрация",
+      "url": "https://ontime-timing.com/?p=3024",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
+      "status": "manual",
+      "count": 1
+    },
+    {
+      "id": "tuzla-night-5k-2027",
+      "name": "Tuzlanska noćna petica 2027 · организатор / регистрация",
+      "url": "https://ontime-timing.com/?p=3042",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
+      "status": "manual",
+      "count": 1
+    },
+    {
+      "id": "varna-marathon-2027",
+      "name": "Marathon Varna 2027 · организатор / регистрация",
+      "url": "https://marathonvarna42km.com/en/stranica/informaciya",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
+      "status": "manual",
+      "count": 1
+    },
+    {
+      "id": "swim4dreams-2027",
+      "name": "Swim4Dreams Open Water Festival 2027 · организатор / регистрация",
+      "url": "https://www.72ore-swim4dreams.ro/en/program",
+      "checkedAt": "2026-11-16T08:16:07+00:00",
+      "status": "manual",
+      "count": 1
     }
   ],
   "events": [
@@ -747,13 +931,13 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         },
         {
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/b2run-zagreb",
-          "checkedAt": "2026-11-03T19:53:37+00:00"
+          "checkedAt": "2026-11-16T08:11:16+00:00"
         }
       ],
       "city": "Zagreb"
@@ -772,7 +956,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -792,7 +976,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -843,7 +1027,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/1-niski-polumaraton-2026",
-          "checkedAt": "2026-11-03T19:53:08+00:00"
+          "checkedAt": "2026-11-16T08:10:34+00:00"
         }
       ],
       "distances": [
@@ -872,7 +1056,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/28-beogradski-ultramaraton-sri-cinmoj-trke-na-6-12-i-24-sata",
-          "checkedAt": "2026-11-03T19:53:07+00:00"
+          "checkedAt": "2026-11-16T08:10:34+00:00"
         }
       ],
       "distances": [],
@@ -897,7 +1081,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -917,7 +1101,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -992,7 +1176,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/trka-oktobar-2026-kovin",
-          "checkedAt": "2026-11-03T19:53:07+00:00"
+          "checkedAt": "2026-11-16T08:10:34+00:00"
         }
       ],
       "distances": [
@@ -1064,7 +1248,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -1084,7 +1268,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/14-kragujevacki-polumaraton",
-          "checkedAt": "2026-11-03T19:53:07+00:00"
+          "checkedAt": "2026-11-16T08:10:34+00:00"
         },
         {
           "id": "trka",
@@ -1151,7 +1335,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -1171,7 +1355,7 @@
           "id": "montenegro",
           "name": "Montenegro Running Calendar",
           "url": "https://runningkalender.vercel.app/",
-          "checkedAt": "2026-11-03T19:53:47+00:00"
+          "checkedAt": "2026-11-16T08:11:28+00:00"
         }
       ],
       "description": "Дистанции по календарю: 10K",
@@ -1191,7 +1375,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "event",
@@ -1231,7 +1415,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -1251,7 +1435,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/petrovaradin-fortress-night-trail-serbia-epic-2026",
-          "checkedAt": "2026-11-03T19:53:26+00:00"
+          "checkedAt": "2026-11-16T08:11:01+00:00"
         }
       ],
       "distances": [
@@ -1278,7 +1462,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/spartan-race-hvar",
-          "checkedAt": "2026-11-03T19:53:06+00:00"
+          "checkedAt": "2026-11-16T08:10:33+00:00"
         }
       ],
       "distances": [
@@ -1309,7 +1493,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/1-green-gate-trail",
-          "checkedAt": "2026-11-03T19:53:06+00:00"
+          "checkedAt": "2026-11-16T08:10:33+00:00"
         },
         {
           "id": "trka",
@@ -1364,7 +1548,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/kostolacki-polumaraton-2026",
-          "checkedAt": "2026-11-03T19:53:06+00:00"
+          "checkedAt": "2026-11-16T08:10:33+00:00"
         }
       ],
       "distances": [
@@ -1392,7 +1576,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -1412,7 +1596,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/ocr-invictus-challenge-fruska-gora",
-          "checkedAt": "2026-11-03T19:53:07+00:00"
+          "checkedAt": "2026-11-16T08:10:33+00:00"
         }
       ],
       "distances": [
@@ -1461,7 +1645,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/subotica-trail-2026",
-          "checkedAt": "2026-11-03T19:53:06+00:00"
+          "checkedAt": "2026-11-16T08:10:34+00:00"
         },
         {
           "id": "psk-spartak",
@@ -1497,7 +1681,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/ultimate-ocr-70-avala-2026",
-          "checkedAt": "2026-11-03T19:53:06+00:00"
+          "checkedAt": "2026-11-16T08:10:33+00:00"
         },
         {
           "id": "trka",
@@ -1574,7 +1758,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -1594,7 +1778,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/34-novosadski-maraton",
-          "checkedAt": "2026-11-03T19:53:05+00:00"
+          "checkedAt": "2026-11-16T08:10:32+00:00"
         }
       ],
       "distances": [
@@ -1627,7 +1811,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/5-trka-lazaro-kardenasa",
-          "checkedAt": "2026-11-03T19:53:06+00:00"
+          "checkedAt": "2026-11-16T08:10:32+00:00"
         },
         {
           "id": "trka",
@@ -1692,7 +1876,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -1712,7 +1896,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/11-sibenskih-deset-drazenova-cetvorka",
-          "checkedAt": "2026-11-03T19:53:11+00:00"
+          "checkedAt": "2026-11-16T08:10:39+00:00"
         }
       ],
       "distances": [
@@ -1742,7 +1926,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -1785,7 +1969,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -1825,7 +2009,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -1845,7 +2029,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "event",
@@ -1865,7 +2049,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/trcimo-za-zivot",
-          "checkedAt": "2026-11-03T19:53:11+00:00"
+          "checkedAt": "2026-11-16T08:10:39+00:00"
         }
       ],
       "distances": [
@@ -1892,7 +2076,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -1912,7 +2096,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/30-apatinski-dunavski-polumaraton",
-          "checkedAt": "2026-11-03T19:53:08+00:00"
+          "checkedAt": "2026-11-16T08:10:35+00:00"
         },
         {
           "id": "trka",
@@ -1948,7 +2132,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -1968,7 +2152,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/kamenica-trejl-2026",
-          "checkedAt": "2026-11-03T19:53:08+00:00"
+          "checkedAt": "2026-11-16T08:10:35+00:00"
         }
       ],
       "distances": [
@@ -2017,7 +2201,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/povlen-trail-2026",
-          "checkedAt": "2026-11-03T19:53:09+00:00"
+          "checkedAt": "2026-11-16T08:10:35+00:00"
         }
       ],
       "distances": [],
@@ -2042,7 +2226,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2062,7 +2246,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2082,7 +2266,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/11-dame-trce-to-sam-ja",
-          "checkedAt": "2026-11-03T19:53:05+00:00"
+          "checkedAt": "2026-11-16T08:10:32+00:00"
         },
         {
           "id": "trka",
@@ -2116,7 +2300,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/4-salamander-trail-2026",
-          "checkedAt": "2026-11-03T19:53:09+00:00"
+          "checkedAt": "2026-11-16T08:10:36+00:00"
         }
       ],
       "distances": [
@@ -2144,7 +2328,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "event",
@@ -2164,7 +2348,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/87-tar-tan-maraton",
-          "checkedAt": "2026-11-03T19:53:09+00:00"
+          "checkedAt": "2026-11-16T08:10:35+00:00"
         }
       ],
       "distances": [
@@ -2193,7 +2377,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/apfel-arena-makarska-half-marathon",
-          "checkedAt": "2026-11-03T19:53:05+00:00"
+          "checkedAt": "2026-11-16T08:10:32+00:00"
         }
       ],
       "distances": [
@@ -2222,7 +2406,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2242,7 +2426,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/ovcar-2026",
-          "checkedAt": "2026-11-03T19:53:09+00:00"
+          "checkedAt": "2026-11-16T08:10:36+00:00"
         }
       ],
       "distances": [],
@@ -2267,7 +2451,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2287,7 +2471,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/viking-challenge-trail-2026",
-          "checkedAt": "2026-11-03T19:53:09+00:00"
+          "checkedAt": "2026-11-16T08:10:35+00:00"
         }
       ],
       "distances": [
@@ -2317,7 +2501,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2358,7 +2542,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2379,7 +2563,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "event",
@@ -2420,13 +2604,13 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         },
         {
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/terme-sveti-martin-fundrace-2026",
-          "checkedAt": "2026-11-03T19:53:05+00:00"
+          "checkedAt": "2026-11-16T08:10:32+00:00"
         }
       ],
       "city": "Toplice Sveti Martin"
@@ -2475,7 +2659,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2495,7 +2679,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/6-ulicna-trka-ecka",
-          "checkedAt": "2026-11-03T19:53:04+00:00"
+          "checkedAt": "2026-11-16T08:10:31+00:00"
         },
         {
           "id": "trka",
@@ -2530,7 +2714,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/88-tar-tan-maraton",
-          "checkedAt": "2026-11-03T19:53:04+00:00"
+          "checkedAt": "2026-11-16T08:10:31+00:00"
         }
       ],
       "distances": [
@@ -2586,7 +2770,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/gledic-ultra-trejl-2026",
-          "checkedAt": "2026-11-03T19:53:04+00:00"
+          "checkedAt": "2026-11-16T08:10:32+00:00"
         }
       ],
       "distances": [
@@ -2615,7 +2799,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2635,7 +2819,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2677,7 +2861,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/25-leskovacki-polumaraton",
-          "checkedAt": "2026-11-03T19:53:12+00:00"
+          "checkedAt": "2026-11-16T08:10:42+00:00"
         }
       ],
       "distances": [
@@ -2706,7 +2890,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/6-pazarski-polumaraton",
-          "checkedAt": "2026-11-03T19:53:04+00:00"
+          "checkedAt": "2026-11-16T08:10:41+00:00"
         },
         {
           "id": "trka",
@@ -2749,7 +2933,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2821,7 +3005,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2866,7 +3050,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2936,7 +3120,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         },
         {
           "id": "trcanje",
@@ -2967,7 +3151,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/obala-ultra-trail-2026",
-          "checkedAt": "2026-11-03T19:53:04+00:00"
+          "checkedAt": "2026-11-16T08:10:31+00:00"
         }
       ],
       "distances": [
@@ -2998,7 +3182,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3018,7 +3202,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/14-otvoreno-prvenstvo-fruske-gore-u-planinskom-trcanju",
-          "checkedAt": "2026-11-03T19:53:04+00:00"
+          "checkedAt": "2026-11-16T08:10:31+00:00"
         },
         {
           "id": "trka",
@@ -3028,7 +3212,9 @@
         }
       ],
       "distances": [
-        6
+        1,
+        6,
+        12
       ],
       "coordinates": {
         "latitude": 45.1857885,
@@ -3052,13 +3238,13 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/15-zagrebacki-nocni-cener",
-          "checkedAt": "2026-11-03T19:53:04+00:00"
+          "checkedAt": "2026-11-16T08:10:31+00:00"
         },
         {
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "distances": [
@@ -3085,7 +3271,7 @@
           "id": "montenegro",
           "name": "Montenegro Running Calendar",
           "url": "https://runningkalender.vercel.app/",
-          "checkedAt": "2026-11-03T19:53:47+00:00"
+          "checkedAt": "2026-11-16T08:11:28+00:00"
         },
         {
           "id": "mamayer",
@@ -3117,7 +3303,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3162,39 +3348,11 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
       "city": "Stara Novalja"
-    },
-    {
-      "id": "curated-tirana-2026",
-      "name": "Wizz Air Tirana Marathon",
-      "date": "2026-11-14",
-      "endDate": "2026-11-15",
-      "location": "Tirana",
-      "country": "AL",
-      "type": "road",
-      "url": "https://www.tiranamarathon.com/en",
-      "sources": [
-        {
-          "id": "tirana-2026",
-          "name": "Tirana Marathon · организатор",
-          "url": "https://www.tiranamarathon.com/en",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
-        }
-      ],
-      "verification": "manual",
-      "shortName": "Tirana Marathon",
-      "city": "Tirana",
-      "distances": [
-        5,
-        10,
-        21.1,
-        42.195
-      ],
-      "description": "Перенесён с 24–25 октября на 14–15 ноября. 14 ноября — 5 км и We Too; 15 ноября — 10 км, полумарафон и марафон. Старты в 09:00. Ранее купленные билеты автоматически перенесены; регистрация продолжается."
     },
     {
       "id": "trcanje-83d2d29bda651f",
@@ -3210,7 +3368,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3242,6 +3400,59 @@
       "shortName": "Forza Crew 22K"
     },
     {
+      "id": "curated-tirana-2026",
+      "name": "Wizz Air Tirana Marathon",
+      "date": "2026-11-15",
+      "endDate": "2026-11-15",
+      "location": "Tirana",
+      "country": "AL",
+      "type": "road",
+      "url": "https://www.tiranamarathon.com/en",
+      "sources": [
+        {
+          "id": "tirana-2026",
+          "name": "Tirana Marathon · организатор",
+          "url": "https://www.tiranamarathon.com/en",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        }
+      ],
+      "verification": "manual",
+      "shortName": "Tirana Marathon",
+      "city": "Tirana",
+      "distances": [
+        5,
+        10,
+        21.1,
+        42.195
+      ],
+      "description": "Окончательная программа на 15 ноября: 10 км в 09:00, марафон и полумарафон в 09:20, 5 км в 09:30, We Too в 09:35. Первоначальные октябрьские даты были перенесены."
+    },
+    {
+      "id": "verified-forza-18k-2026",
+      "name": "Forza Crew 18K — совместный трейловый выход",
+      "date": "2026-11-21",
+      "endDate": "2026-11-21",
+      "city": "Podbukovi",
+      "location": "Podbukovi",
+      "country": "RS",
+      "type": "trail",
+      "url": "https://trka.rs/events/995-3-forza-crew-18k/",
+      "description": "Совместный выход с гидами West Serbia Trails, без соревнования на время. Подробный анонс указывает Подбукови, слияние Crna reka и Bukovska reka; общее поле карточки ещё содержит Bacevci. Точную точку сбора присылают после регистрации. Минимум 10 участников.",
+      "verification": "manual",
+      "sources": [
+        {
+          "id": "forza-18k-2026",
+          "name": "Forza Crew 18K — совместный трейловый выход · организатор / регистрация",
+          "url": "https://trka.rs/events/995-3-forza-crew-18k/",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        }
+      ],
+      "distances": [
+        18
+      ],
+      "shortName": "Forza Crew 18K"
+    },
+    {
       "id": "trcanje-f7297a168e71da",
       "name": "43. Halfmarathon Nin-Zadar 2026.",
       "date": "2026-11-22",
@@ -3255,7 +3466,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3277,15 +3488,40 @@
           "id": "belgrade-marathon",
           "name": "Beogradski maraton · организатор",
           "url": "https://bgdmarathon.org/07-sava-osiguranje-beogradski-polumaraton-2026/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
         10,
         21.1
       ],
-      "description": "10 км и полумарафон. Старт волнами с 10:00; лимит 3 часа.",
+      "description": "10 км и полумарафон. Старт волнами с 10:00; лимит 3 часа. Выдача пакетов 19–21 ноября с 12:00 до 22:00: третий этаж ТЦ Ušće, Food Corner, терраса рядом с McDonald’s.",
       "shortName": "Белградский полумарафон"
+    },
+    {
+      "id": "verified-forza-15k-2026",
+      "name": "Forza Crew 15K — совместный трейловый выход",
+      "date": "2026-11-22",
+      "endDate": "2026-11-22",
+      "city": "Podbukovi",
+      "location": "Podbukovi",
+      "country": "RS",
+      "type": "trail",
+      "url": "https://trka.rs/events/996-4-forza-crew-15k/",
+      "description": "Совместный выход с гидами West Serbia Trails, без соревнования на время. Подробный анонс указывает Подбукови, слияние Crna reka и Bukovska reka; общее поле карточки ещё содержит Bacevci. Точную точку сбора присылают после регистрации. Минимум 10 участников.",
+      "verification": "manual",
+      "sources": [
+        {
+          "id": "forza-15k-2026",
+          "name": "Forza Crew 15K — совместный трейловый выход · организатор / регистрация",
+          "url": "https://trka.rs/events/996-4-forza-crew-15k/",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        }
+      ],
+      "distances": [
+        15
+      ],
+      "shortName": "Forza Crew 15K"
     },
     {
       "id": "trcanje-6258fa8ed8f902",
@@ -3301,7 +3537,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3323,7 +3559,7 @@
           "id": "dromeis-evias",
           "name": "Dromeis Evias · организатор",
           "url": "https://dromeisevias.gr/en/homeen-2/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "description": "Даты объявлены в календаре организатора; подробная программа нового выпуска ещё уточняется.",
@@ -3343,13 +3579,13 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/13-krapinski-cener",
-          "checkedAt": "2026-11-03T19:53:30+00:00"
+          "checkedAt": "2026-11-16T08:11:06+00:00"
         },
         {
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "distances": [
@@ -3362,6 +3598,67 @@
       },
       "countryMethod": "coordinates-natural-earth",
       "city": "Krapina"
+    },
+    {
+      "id": "verified-babe-trail-2026",
+      "name": "Babe Trail",
+      "date": "2026-11-29",
+      "endDate": "2026-11-29",
+      "city": "Stojnik",
+      "location": "Osnovna škola Cana Marjanović, Stojnik 2",
+      "country": "RS",
+      "type": "trail",
+      "url": "https://trka.rs/events/997-babe-trail/",
+      "description": "Трейл на 11,5 км от клуба Gradski trkački. Старт в 12:00, регистрация до 25 ноября.",
+      "verification": "manual",
+      "sources": [
+        {
+          "id": "babe-trail-2026",
+          "name": "Babe Trail · организатор / регистрация",
+          "url": "https://trka.rs/events/997-babe-trail/",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        }
+      ],
+      "distances": [
+        11.5
+      ]
+    },
+    {
+      "id": "trkesrbija-zapad-fruske-gore-2026",
+      "name": "Na tragu Bizona Trejl — 7. kolo VTL",
+      "date": "2026-11-29",
+      "endDate": "2026-11-29",
+      "location": "Lovački dom, Grgurevci, Fruška gora",
+      "country": "RS",
+      "type": "trail",
+      "url": "https://www.serbiarun.rs/2026/7-kolo-vtl-grgurevci-na-tragu-bizona-trejl",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/zapad-fruske-gore-2026",
+          "checkedAt": "2026-11-16T08:11:06+00:00"
+        },
+        {
+          "id": "vtl-grgurevci-2026",
+          "name": "Na tragu Bizona Trejl — 7. kolo VTL · организатор / регистрация",
+          "url": "https://www.serbiarun.rs/2026/7-kolo-vtl-grgurevci-na-tragu-bizona-trejl",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        }
+      ],
+      "distances": [
+        9.6,
+        21
+      ],
+      "coordinates": {
+        "latitude": 45.1058235,
+        "longitude": 19.6465224
+      },
+      "countryMethod": "coordinates-natural-earth",
+      "city": "Grgurevci",
+      "description": "Этап Воеводинской трекинговой лиги: 9,6 и 21 км. По программе старт в 10:00.",
+      "verification": "manual",
+      "needsReview": false
     },
     {
       "id": "verified-orange-day-banja-luka-2026",
@@ -3380,7 +3677,7 @@
           "id": "orange-day-banja-luka-2026",
           "name": "Orange Day Family Run 2026 · анонс / регистрация",
           "url": "https://ontime-timing.com/?p=2977",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -3401,36 +3698,35 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
       "city": "Velika"
     },
     {
-      "id": "trkesrbija-zapad-fruske-gore-2026",
-      "name": "Zapad Fruške Gore 2026",
+      "id": "verified-timok-run-za-lazu-2026",
+      "name": "Timok Run za Lazu",
       "date": "2026-11-29",
       "endDate": "2026-11-29",
-      "location": "Lovački dom, Grgurevci",
+      "city": "Knjaževac",
+      "location": "Osnovna muzička škola Predrag Milošević, Knjaževac",
       "country": "RS",
-      "type": "trail",
-      "url": "https://trkesrbija.rs/dogadjaji/zapad-fruske-gore-2026",
+      "type": "road",
+      "url": "https://trka.rs/events/994-timok-run-za-lazu/",
+      "description": "Забег на 5 км. Начало в 11:00; регистрация до 22 ноября.",
+      "verification": "manual",
       "sources": [
         {
-          "id": "trkesrbija",
-          "name": "Trke Srbija",
-          "url": "https://trkesrbija.rs/dogadjaji/zapad-fruske-gore-2026",
-          "checkedAt": "2026-11-03T19:53:30+00:00"
+          "id": "timok-run-za-lazu-2026",
+          "name": "Timok Run za Lazu · организатор / регистрация",
+          "url": "https://trka.rs/events/994-timok-run-za-lazu/",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
-      "distances": [],
-      "coordinates": {
-        "latitude": 45.1058235,
-        "longitude": 19.6465224
-      },
-      "countryMethod": "coordinates-natural-earth",
-      "city": "Grgurevci"
+      "distances": [
+        5
+      ]
     },
     {
       "id": "trkesrbija-13-zagrepcanka-512",
@@ -3446,7 +3742,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/13-zagrepcanka-512",
-          "checkedAt": "2026-11-03T19:53:37+00:00"
+          "checkedAt": "2026-11-16T08:11:16+00:00"
         }
       ],
       "distances": [],
@@ -3472,7 +3768,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3492,13 +3788,13 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/7-sibenik-half-marathon-runesco",
-          "checkedAt": "2026-11-03T19:53:37+00:00"
+          "checkedAt": "2026-11-16T08:11:16+00:00"
         },
         {
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "distances": [
@@ -3528,7 +3824,7 @@
           "id": "mamayer",
           "name": "Multisport akademija Mayer",
           "url": "https://mamayer.com/trke/",
-          "checkedAt": "2026-10-03T12:27:04+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -3550,7 +3846,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3570,7 +3866,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3590,7 +3886,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3613,12 +3909,37 @@
           "id": "zimski-half-novi-sad-2026",
           "name": "10. Memorijal prof. dr Franja Fratrić — 24. Zimski polumaraton · организатор / регистрация",
           "url": "https://trka.rs/events/971-10-memorijal-prof-dr-franja-fratri%C4%87-24-zimski-polu/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
         5,
         21
+      ]
+    },
+    {
+      "id": "verified-vtl-debeljaca-2026",
+      "name": "Vetrenjača Trejl — 8. kolo VTL",
+      "date": "2026-12-06",
+      "endDate": "2026-12-06",
+      "city": "Debeljača",
+      "location": "Debeljača",
+      "country": "RS",
+      "type": "trail",
+      "url": "https://www.serbiarun.rs/2026/8-kolo-vtl-debeljaca-vetrenjaca-trejl",
+      "description": "Этап Воеводинской трекинговой лиги: 10,9 и 20,6 км. По программе старт в 10:00.",
+      "verification": "manual",
+      "sources": [
+        {
+          "id": "vtl-debeljaca-2026",
+          "name": "Vetrenjača Trejl — 8. kolo VTL · организатор / регистрация",
+          "url": "https://www.serbiarun.rs/2026/8-kolo-vtl-debeljaca-vetrenjaca-trejl",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        }
+      ],
+      "distances": [
+        10.9,
+        20.6
       ]
     },
     {
@@ -3635,7 +3956,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3655,7 +3976,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "event",
@@ -3676,7 +3997,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3696,7 +4017,7 @@
           "id": "montenegro",
           "name": "Montenegro Running Calendar",
           "url": "https://runningkalender.vercel.app/",
-          "checkedAt": "2026-11-03T19:53:47+00:00"
+          "checkedAt": "2026-11-16T08:11:28+00:00"
         },
         {
           "id": "boka",
@@ -3728,7 +4049,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/14-reciklazni-maraton",
-          "checkedAt": "2026-11-03T19:53:29+00:00"
+          "checkedAt": "2026-11-16T08:10:27+00:00"
         }
       ],
       "distances": [
@@ -3756,7 +4077,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/deliblatska-pescara-2026",
-          "checkedAt": "2026-11-03T19:53:30+00:00"
+          "checkedAt": "2026-11-16T08:10:28+00:00"
         }
       ],
       "distances": [],
@@ -3781,7 +4102,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "event",
@@ -3797,14 +4118,14 @@
       "country": "BA",
       "type": "road",
       "url": "https://ontime-timing.com/?p=2440",
-      "description": "Праздничный забег на 5 км в 17:00; в программе также Wine Mile в 15:30.",
+      "description": "Праздничный забег на 5 км в 17:30; в программе также Wine Mile в 15:30.",
       "verification": "manual",
       "sources": [
         {
           "id": "advent-sarajevo-2026",
           "name": "Advent Run Sarajevo 2026 · анонс / регистрация",
           "url": "https://ontime-timing.com/?p=2440",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -3826,7 +4147,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3846,7 +4167,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3866,7 +4187,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3888,7 +4209,7 @@
           "id": "mamayer",
           "name": "Multisport akademija Mayer",
           "url": "https://mamayer.com/trke/",
-          "checkedAt": "2026-10-03T12:27:04+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -3913,7 +4234,7 @@
           "id": "mamayer",
           "name": "Multisport akademija Mayer",
           "url": "https://mamayer.com/trke/",
-          "checkedAt": "2026-10-03T12:27:04+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -3936,7 +4257,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/1-nocni-trail-krsta-tibuzda",
-          "checkedAt": "2026-11-03T19:53:08+00:00"
+          "checkedAt": "2026-11-16T08:10:28+00:00"
         },
         {
           "id": "trka",
@@ -3959,6 +4280,75 @@
       "description": "Ночной трейл в Тибужде рядом с Вране, дистанции 5 и 10 км. Регистрация по положению открыта до 18 декабря."
     },
     {
+      "id": "verified-resolution-run-2026",
+      "name": "4. Resolution Run Kalemegdan",
+      "date": "2026-12-26",
+      "endDate": "2026-12-26",
+      "city": "Beograd",
+      "location": "Kalemegdan, Beograd",
+      "country": "RS",
+      "type": "road",
+      "url": "https://resolution-run.com/",
+      "description": "Новогодний забег на Калемегдане: 5,5 и 11 км. На сайте организатора старт в 09:30; в календаре регистрации указано 09:00 — окончательное время проверьте перед стартом.",
+      "verification": "manual",
+      "sources": [
+        {
+          "id": "resolution-run-2026",
+          "name": "4. Resolution Run Kalemegdan · организатор / регистрация",
+          "url": "https://resolution-run.com/",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        },
+        {
+          "id": "resolution-run-2026",
+          "name": "4. Resolution Run Kalemegdan · организатор / регистрация",
+          "url": "https://runtrace.net/?event=rrun2026",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        }
+      ],
+      "distances": [
+        5.5,
+        11
+      ],
+      "shortName": "Новогодний Resolution Run"
+    },
+    {
+      "id": "trkesrbija-all-in-one-novogodisnja-trka-rcn",
+      "name": "ALL IN ONE 7 – Novogodišnja trka RCN",
+      "date": "2026-12-26",
+      "endDate": "2026-12-26",
+      "location": "Parking iza DIS-a, ulaz u Vodovod, Niš",
+      "country": "RS",
+      "type": "road",
+      "url": "https://trkesrbija.rs/dogadjaji/all-in-one-novogodisnja-trka-rcn",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/all-in-one-novogodisnja-trka-rcn",
+          "checkedAt": "2026-11-16T08:10:28+00:00"
+        },
+        {
+          "id": "rcn-registration",
+          "name": "Организатор / регистрация",
+          "url": "https://www.trkesrbija.rs/dogadjaji/all-in-one-novogodisnja-trka-rcn",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        }
+      ],
+      "distances": [
+        5,
+        10,
+        21
+      ],
+      "coordinates": {
+        "latitude": 43.319837,
+        "longitude": 21.939838
+      },
+      "countryMethod": "coordinates-natural-earth",
+      "city": "Niš",
+      "description": "Новогодний забег Running Club Niš на 5, 10 и 21 км. Старт в 10:00; сбор у парковки за DIS, рядом со входом в Vodovod.",
+      "needsReview": false
+    },
+    {
       "id": "trkesrbija-3-novogodisnji-mrazaton-2026",
       "name": "3. Novogodišnji Mrazaton 2026",
       "date": "2026-12-27",
@@ -3966,13 +4356,19 @@
       "location": "Savsko šetalište, Beograd",
       "country": "RS",
       "type": "road",
-      "url": "https://trkesrbija.rs/dogadjaji/3-novogodisnji-mrazaton-2026",
+      "url": "https://novogodisnjimrazaton.com/",
       "sources": [
         {
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/3-novogodisnji-mrazaton-2026",
-          "checkedAt": "2026-11-03T19:53:16+00:00"
+          "checkedAt": "2026-11-16T08:10:46+00:00"
+        },
+        {
+          "id": "mrazaton",
+          "name": "Организатор / регистрация",
+          "url": "https://novogodisnjimrazaton.com/",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -3984,7 +4380,10 @@
         "longitude": 20.4460347
       },
       "countryMethod": "coordinates-natural-earth",
-      "city": "Beograd"
+      "city": "Beograd",
+      "shortName": "Новогодний Мразатон",
+      "description": "Новогодние забеги на 5 и 10 км на Савской набережной. Старт обеих дистанций в 10:00. Регистрация до 17 декабря по сайту организатора.",
+      "needsReview": false
     },
     {
       "id": "trkesrbija-7-winter-trail-race-na-fruskoj-gori",
@@ -4000,7 +4399,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/7-winter-trail-race-na-fruskoj-gori",
-          "checkedAt": "2026-11-03T19:53:16+00:00"
+          "checkedAt": "2026-11-16T08:10:46+00:00"
         }
       ],
       "distances": [
@@ -4028,7 +4427,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/8-christmas-run-powered-by-atletski-klub-fit",
-          "checkedAt": "2026-11-03T19:53:16+00:00"
+          "checkedAt": "2026-11-16T08:10:47+00:00"
         }
       ],
       "distances": [
@@ -4059,7 +4458,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -4079,7 +4478,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -4102,7 +4501,7 @@
           "id": "usce-new-year-2026",
           "name": "Ušće Novogodišnja trka 2026 · организатор / регистрация",
           "url": "https://bgdmarathon.org/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -4122,13 +4521,13 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/7-sylvester-zagreb-run",
-          "checkedAt": "2026-11-03T19:53:37+00:00"
+          "checkedAt": "2026-11-16T08:11:16+00:00"
         },
         {
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-03T19:53:46+00:00"
+          "checkedAt": "2026-11-16T08:11:27+00:00"
         }
       ],
       "distances": [
@@ -4160,7 +4559,7 @@
           "id": "unusual-marathon-2027",
           "name": "Unusual Marathon 2027 · анонс / регистрация",
           "url": "https://ontime-timing.com/?p=2450",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -4183,7 +4582,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/sidski-novogodisnji-maraton-2027",
-          "checkedAt": "2026-11-03T19:53:09+00:00"
+          "checkedAt": "2026-11-16T08:10:36+00:00"
         }
       ],
       "distances": [
@@ -4233,7 +4632,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/23-atletski-polumaraton-maslenica-2027",
-          "checkedAt": "2026-11-03T19:53:37+00:00"
+          "checkedAt": "2026-11-16T08:10:27+00:00"
         }
       ],
       "distances": [
@@ -4283,7 +4682,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/zagreb-winter-classic-5k-10k",
-          "checkedAt": "2026-11-03T19:53:37+00:00"
+          "checkedAt": "2026-11-16T08:11:16+00:00"
         }
       ],
       "distances": [
@@ -4320,7 +4719,7 @@
           "id": "zimski-night-half-2027",
           "name": "10. Zimski noćni polumaraton · анонс / регистрация",
           "url": "https://trkesrbija.rs/dogadjaji/10-zimski-nocni-polumaraton",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -4343,7 +4742,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/10-hervis-zimske-varazdinske-utrke",
-          "checkedAt": "2026-11-03T19:53:36+00:00"
+          "checkedAt": "2026-11-16T08:11:16+00:00"
         }
       ],
       "distances": [
@@ -4373,7 +4772,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/10-slavonska-trka",
-          "checkedAt": "2026-11-03T19:53:37+00:00"
+          "checkedAt": "2026-11-16T08:11:15+00:00"
         }
       ],
       "distances": [
@@ -4408,19 +4807,19 @@
           "id": "split-marathon",
           "name": "Split Marathon · организатор",
           "url": "https://splitmarathon.com/maraton/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         },
         {
           "id": "split-marathon",
           "name": "Split Marathon · полумарафон",
           "url": "https://splitmarathon.com/polumaraton/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         },
         {
           "id": "split-marathon",
           "name": "Split Marathon · программа",
           "url": "https://splitmarathon.com/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "description": "13 февраля — семейные забеги 2 и 5 км; 14 февраля — 10 км, полумарафон и марафон. Старт на набережной Riva.",
@@ -4432,6 +4831,37 @@
         42.195
       ],
       "shortName": "Split Marathon"
+    },
+    {
+      "id": "verified-love-run-belgrade-2027",
+      "name": "Love Run Beograd 2027",
+      "date": "2027-02-21",
+      "endDate": "2027-02-21",
+      "city": "Beograd",
+      "location": "Beograd",
+      "country": "RS",
+      "type": "road",
+      "url": "https://runtrace.net/loverun2027",
+      "description": "Забеги на 5 и 10 км с командными категориями. Начало в 12:00; точную стартовую площадку уточняйте у организатора.",
+      "verification": "manual",
+      "sources": [
+        {
+          "id": "love-run-belgrade-2027",
+          "name": "Love Run Beograd 2027 · организатор / регистрация",
+          "url": "https://runtrace.net/loverun2027",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        },
+        {
+          "id": "love-run-belgrade-2027",
+          "name": "Love Run Beograd 2027 · организатор / регистрация",
+          "url": "https://runtrace.net/",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        }
+      ],
+      "distances": [
+        5,
+        10
+      ]
     },
     {
       "id": "verified-divca-winter-2027",
@@ -4450,7 +4880,7 @@
           "id": "divca-winter-2027",
           "name": "Divča Winter Trail · организатор / регистрация",
           "url": "https://trka.rs/events/958-divca-winter-trail/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ]
     },
@@ -4464,23 +4894,28 @@
       "country": "RS",
       "type": "trail",
       "url": "https://www.serbiarun.rs/2027/it09",
-      "description": "Трейловые забеги и каникросс. Центр соревнований — охотничий дом Lane в Ярковцах. Длины маршрутов в разных разделах карточки расходятся; уточняйте выбранную дистанцию при регистрации.",
+      "description": "Трейловые забеги на 5,3, 11,4 и 25,6 км и каникросс на 5,3 км. Центр соревнований — охотничий дом Lane в Ярковцах. Основные старты в 10:00, каникросс в 10:30.",
       "verification": "manual",
       "sources": [
         {
           "id": "it09-jarkovci-2027",
           "name": "IT09 — Ko je smestio Zeki trejleru · организатор / регистрация",
           "url": "https://www.serbiarun.rs/2027/it09",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         },
         {
           "id": "it09-jarkovci-2027",
           "name": "IT09 — Ko je smestio Zeki trejleru · организатор / регистрация",
           "url": "https://www.serbiarun.rs/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
-      "shortName": "IT09 Jarkovci"
+      "shortName": "IT09 Jarkovci",
+      "distances": [
+        5.3,
+        11.4,
+        25.6
+      ]
     },
     {
       "id": "verified-serres-circuit-run-2027",
@@ -4499,13 +4934,13 @@
           "id": "serres-circuit-run-2027",
           "name": "Serres Circuit Run 2027 · организатор",
           "url": "https://serrescircuitrun.gr/en/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         },
         {
           "id": "serres-circuit-run-2027",
           "name": "Serres Circuit Run 2027 · организатор",
           "url": "https://serrescircuitrun.gr/en/race-rules-2-2-2-2/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "shortName": "Serres Circuit Run"
@@ -4524,7 +4959,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/12-krusevacki-polumaraton",
-          "checkedAt": "2026-11-03T19:53:24+00:00"
+          "checkedAt": "2026-11-16T08:10:59+00:00"
         }
       ],
       "distances": [
@@ -4556,7 +4991,7 @@
           "id": "sri-chinmoy-skopje-2027",
           "name": "28th Sri Chinmoy Marathon 2027 · организатор / регистрация",
           "url": "https://mk.srichinmoyraces.org/scm-skopje",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -4583,7 +5018,7 @@
           "id": "plava-laguna-half-2027",
           "name": "Plava Laguna Polumaraton 2027 · официальный анонс / регистрация",
           "url": "https://www.plavalaguna.com/hr/istrazite/eventi/plava-laguna-polumaraton/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "shortName": "Plava Laguna Polumaraton"
@@ -4604,7 +5039,7 @@
           "id": "mostar-run",
           "name": "Mostar Run · организатор",
           "url": "https://mostar.run/en/races/half-marathon/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "description": "Старт в 08:30 у моста Vojno–Potoci, финиш у Mepas Mall.",
@@ -4662,14 +5097,38 @@
           "id": "istria-utmb",
           "name": "Istria 100 by UTMB · расписание",
           "url": "https://istria.utmb.world/races-runners/other-information/FAQ",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         },
         {
           "id": "istria-utmb",
           "name": "Istria 100 by UTMB · организатор",
           "url": "https://istria.utmb.world/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
+      ]
+    },
+    {
+      "id": "verified-kablar-skyrace-2027",
+      "name": "Kablar Skyrace 2027",
+      "date": "2027-04-03",
+      "endDate": "2027-04-03",
+      "city": "Ovčar Banja",
+      "location": "Ovčar Banja",
+      "country": "RS",
+      "type": "trail",
+      "url": "https://myrace.rs/eventzs/2027-04-03-kablar-skyrace-2027/",
+      "description": "Горный забег на 22,4 км от PSS Kablar. Старт в 10:00.",
+      "verification": "manual",
+      "sources": [
+        {
+          "id": "kablar-skyrace-2027",
+          "name": "Kablar Skyrace 2027 · организатор / регистрация",
+          "url": "https://myrace.rs/eventzs/2027-04-03-kablar-skyrace-2027/",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        }
+      ],
+      "distances": [
+        22.4
       ]
     },
     {
@@ -4689,13 +5148,13 @@
           "id": "ljubinje-5k-2027",
           "name": "Ljubinje 5K 2027 · организатор / регистрация",
           "url": "https://www.serbiarun.rs/2027/ljubinje-5k-2027",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         },
         {
           "id": "ljubinje-5k-2027",
           "name": "Ljubinje 5K 2027 · организатор / регистрация",
           "url": "https://www.serbiarun.rs/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -4719,7 +5178,7 @@
           "id": "tesanj-5k-2027",
           "name": "3. Gradska trka Tešanj 5K 2027 · анонс / регистрация",
           "url": "https://ontime-timing.com/?p=2837",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -4743,7 +5202,7 @@
           "id": "ostroski-half-2027",
           "name": "10. Ostroški polumaraton · организатор / регистрация",
           "url": "https://trka.rs/events/954-10-ostro%C5%A1ki-polumaraton/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -4765,7 +5224,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/rovinj-run-popolana",
-          "checkedAt": "2026-11-03T19:53:42+00:00"
+          "checkedAt": "2026-11-16T08:11:23+00:00"
         }
       ],
       "distances": [
@@ -4794,7 +5253,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/40-powerade-beogradski-maraton",
-          "checkedAt": "2026-11-03T19:53:13+00:00"
+          "checkedAt": "2026-11-16T08:10:42+00:00"
         },
         {
           "id": "belgrade-marathon",
@@ -4840,13 +5299,13 @@
           "id": "fruskogorski-maraton-2027",
           "name": "50. Fruškogorski maraton · организатор",
           "url": "https://www.fruskogorski-maraton.com/en/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         },
         {
           "id": "fruskogorski-maraton-2027",
           "name": "50. Fruškogorski maraton · организатор",
           "url": "https://www.fruskogorski-maraton.com/en/info/organized-transport-to-the-start-of-the-marathon/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "shortName": "Fruškogorski maraton"
@@ -4868,13 +5327,13 @@
           "id": "boka-bay-trail-2027",
           "name": "Boka Bay Trail 2027 · организатор",
           "url": "https://live.3hercegnovi.me/event/BBT27/register",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         },
         {
           "id": "boka-bay-trail-2027",
           "name": "Boka Bay Trail 2027 · организатор",
           "url": "https://www.bokabaytrail.com/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -4910,19 +5369,19 @@
           "id": "du-motion",
           "name": "Du Motion · полумарафон",
           "url": "https://du-motion.com/races/half-marathon",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         },
         {
           "id": "du-motion",
           "name": "Du Motion · Run the Wall",
           "url": "https://du-motion.com/races/run-the-wall",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         },
         {
           "id": "du-motion",
           "name": "Du Motion · 5 км",
           "url": "https://du-motion.com/races/5k",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ]
     },
@@ -4942,7 +5401,7 @@
           "id": "dromeis-evias",
           "name": "Dromeis Evias · организатор",
           "url": "https://dromeisevias.gr/en/homeen-2/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "description": "Дата объявлена в календаре организатора; дистанции и программа нового выпуска ещё уточняются.",
@@ -4965,7 +5424,7 @@
           "id": "jablanik-trail-2027",
           "name": "Jablanik Trail · организатор / регистрация",
           "url": "https://trka.rs/events/959-jablanik-trail/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ]
     },
@@ -4986,7 +5445,7 @@
           "id": "sarajevo-marathon-2027",
           "name": "Sarajevo Marathon 2027 · анонс / регистрация",
           "url": "https://ontime-timing.com/?p=2455",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         },
         {
           "id": "sarajevo-marathon-2027",
@@ -5024,13 +5483,37 @@
           "id": "tornik-race-2027",
           "name": "3. Tornik Race · организатор / регистрация",
           "url": "https://trka.rs/events/969-3-tornik-race/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
         6,
         15,
         33
+      ]
+    },
+    {
+      "id": "verified-first-challenge-run-2027",
+      "name": "First Challenge Run 7.7 2027",
+      "date": "2027-05-09",
+      "endDate": "2027-05-09",
+      "city": "Beograd",
+      "location": "Ada Ciganlija, Beograd",
+      "country": "RS",
+      "type": "road",
+      "url": "https://myrace.rs/eventzs/2027-05-09-first-challenge-run-7-7-2027/",
+      "description": "Благотворительный забег на 7,7 км. Старт в 10:00 на Аде-Циганлии.",
+      "verification": "manual",
+      "sources": [
+        {
+          "id": "first-challenge-run-2027",
+          "name": "First Challenge Run 7.7 2027 · организатор / регистрация",
+          "url": "https://myrace.rs/eventzs/2027-05-09-first-challenge-run-7-7-2027/",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        }
+      ],
+      "distances": [
+        7.7
       ]
     },
     {
@@ -5050,7 +5533,7 @@
           "id": "halkeco-skopje-2027",
           "name": "HalkEco Skopje Run 10K 2027 · организатор / регистрация",
           "url": "https://prijavi.skopskimaraton.mk/en/events/halkeco-skopje-trca-10k-2027/register",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -5080,7 +5563,7 @@
           "id": "ugrin-run-2027",
           "name": "Ugrin Run 2027 · анонс / регистрация",
           "url": "https://trkesrbija.rs/dogadjaji/ugrin-run-2027",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -5111,11 +5594,37 @@
           "id": "dragutin-tomasevic-2027",
           "name": "Dragutin Tomašević 2027 · анонс / регистрация",
           "url": "https://trkesrbija.rs/dogadjaji/dragutin-tomasevic-2027",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
         10
+      ]
+    },
+    {
+      "id": "verified-varna-marathon-2027",
+      "name": "Marathon Varna 2027",
+      "date": "2027-05-16",
+      "endDate": "2027-05-16",
+      "city": "Varna",
+      "location": "Nezavisimost Square, Varna",
+      "country": "BG",
+      "type": "road",
+      "url": "https://marathonvarna42km.com/en/stranica/informaciya",
+      "description": "Марафон, полумарафон и 10,5 км. Старт в 09:30 на площади Независимости у оперного театра.",
+      "verification": "manual",
+      "sources": [
+        {
+          "id": "varna-marathon-2027",
+          "name": "Marathon Varna 2027 · организатор / регистрация",
+          "url": "https://marathonvarna42km.com/en/stranica/informaciya",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        }
+      ],
+      "distances": [
+        10.5,
+        21,
+        42
       ]
     },
     {
@@ -5134,7 +5643,7 @@
           "id": "trka",
           "name": "trka.rs · анонс организатора",
           "url": "https://trka.rs/events/938-2-tibu%C5%BEde-trail/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -5159,12 +5668,37 @@
           "id": "onerun-belgrade-2027",
           "name": "OneRun 2027 · организатор / регистрация",
           "url": "https://trka.rs/events/977-onerun-2027/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
         1,
         5,
+        10,
+        21
+      ]
+    },
+    {
+      "id": "verified-banjaluka-half-2027",
+      "name": "NLB RMC Banjaluka polumaraton 2027",
+      "date": "2027-05-23",
+      "endDate": "2027-05-23",
+      "city": "Banja Luka",
+      "location": "Banjalučka arena, Olimpijskih pobjednika, Banja Luka",
+      "country": "BA",
+      "type": "road",
+      "url": "https://ontime-timing.com/?p=3024",
+      "description": "Полумарафон и IMLEK Protein 10K. Старт в 08:00 у Banjalučka arena.",
+      "verification": "manual",
+      "sources": [
+        {
+          "id": "banjaluka-half-2027",
+          "name": "NLB RMC Banjaluka polumaraton 2027 · организатор / регистрация",
+          "url": "https://ontime-timing.com/?p=3024",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        }
+      ],
+      "distances": [
         10,
         21
       ]
@@ -5183,7 +5717,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/3-mokra-gora-trail",
-          "checkedAt": "2026-11-03T19:53:23+00:00"
+          "checkedAt": "2026-11-16T08:10:57+00:00"
         }
       ],
       "distances": [
@@ -5246,7 +5780,7 @@
           "id": "sencanski-half-2027",
           "name": "2. Senćanski polumaraton · официальный анонс / регистрация",
           "url": "https://trka.rs/events/983-2-sencanski-polumaraton/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -5272,7 +5806,7 @@
           "id": "jajce-triathlon-2027",
           "name": "Jajce Triathlon Challenge 2027 · анонс / регистрация",
           "url": "https://ontime-timing.com/?p=2773",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ]
     },
@@ -5318,13 +5852,13 @@
           "id": "ultraswim-greece-milos-2027",
           "name": "UltraSwim 33.3 Milos 2027 · организатор",
           "url": "https://ultraswim333.com/editions/greece-milos-2027",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         },
         {
           "id": "ultraswim-greece-milos-2027",
           "name": "UltraSwim 33.3 Milos 2027 · организатор",
           "url": "https://ultraswim333.com/events/greece-milos",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -5349,13 +5883,13 @@
           "id": "busteni-ultra-2027",
           "name": "Bușteni Ultra Race 2027 · анонс / регистрация",
           "url": "https://busteniultrarace.ro/en/registration/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         },
         {
           "id": "busteni-ultra-2027",
           "name": "Bușteni Ultra Race 2027 · анонс / регистрация",
           "url": "https://busteniultrarace.ro/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -5364,6 +5898,38 @@
         31.7,
         40.7,
         69.5
+      ]
+    },
+    {
+      "id": "verified-tara-ultra-trail-2027",
+      "name": "Tara Ultra Trail 2027",
+      "date": "2027-06-05",
+      "endDate": "2027-06-05",
+      "city": "Mitrovac na Tari",
+      "location": "Mitrovac na Tari",
+      "country": "RS",
+      "type": "trail",
+      "url": "https://taraultratrail.rs/cesta-pitanja/",
+      "description": "Три дистанции со стартом и финишем в Митроваце: 69 км в 06:00, 21 км в 09:00 и 12 км в 10:00.",
+      "verification": "manual",
+      "sources": [
+        {
+          "id": "tara-ultra-trail-2027",
+          "name": "Tara Ultra Trail 2027 · организатор / регистрация",
+          "url": "https://taraultratrail.rs/cesta-pitanja/",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        },
+        {
+          "id": "tara-ultra-trail-2027",
+          "name": "Tara Ultra Trail 2027 · организатор / регистрация",
+          "url": "https://myrace.rs/eventzs/2027-06-05-tara-ultra-trail-2027/",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        }
+      ],
+      "distances": [
+        12,
+        21,
+        69
       ]
     },
     {
@@ -5383,7 +5949,7 @@
           "id": "epic-vrnjacka-banja-2027",
           "name": "Serbia Epic Hero #1 Vrnjačka Banja · организатор / регистрация",
           "url": "https://trka.rs/events/976-serbia-epic-hero-1-vrnja%C4%8Dka-banja/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -5407,7 +5973,28 @@
           "id": "gradac-vidra-2027",
           "name": "Gradac Vidra Trail · организатор / регистрация",
           "url": "https://trka.rs/events/960-gradac-vidra-trail/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "verified-bike-odyssey-2027",
+      "name": "Bike Odyssey 2027",
+      "date": "2027-06-20",
+      "endDate": "2027-06-27",
+      "city": "Samarina",
+      "location": "Samarina → Kryoneri",
+      "country": "GR",
+      "type": "cycling",
+      "url": "https://bikeodyssey.gr/en/",
+      "description": "Восьмидневная MTB-гонка через горы Пинд: из Самарины к морю, в Крионери. Окончательные этапы 2027 года опубликуют после весенней проверки трасс; километраж прошлого года здесь не переносим.",
+      "verification": "manual",
+      "sources": [
+        {
+          "id": "bike-odyssey-2027",
+          "name": "Bike Odyssey 2027 · организатор / регистрация",
+          "url": "https://bikeodyssey.gr/en/",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ]
     },
@@ -5428,7 +6015,7 @@
           "id": "epic-mionica-2027",
           "name": "Serbia Epic Hero #2 Mionica · организатор / регистрация",
           "url": "https://trka.rs/events/975-serbia-epic-hero-2-mionica/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -5452,7 +6039,7 @@
           "id": "durmitor-100k-2027",
           "name": "Durmitor Trail 100K — Sinjajevina–Durmitor · анонс / регистрация",
           "url": "https://www.durmitortrail.run/en/race/100km-durmitor-trail",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         },
         {
           "id": "durmitor-100k-2027",
@@ -5483,7 +6070,7 @@
           "id": "durmitor-50k-2027",
           "name": "Durmitor Trail 50K · анонс / регистрация",
           "url": "https://www.durmitortrail.run/en/race/50km-durmitor-trail",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         },
         {
           "id": "durmitor-50k-2027",
@@ -5513,7 +6100,28 @@
           "id": "sova-night-2027",
           "name": "Sova Night Trail · организатор / регистрация",
           "url": "https://trka.rs/events/961-sova-night-trail/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "verified-swim4dreams-2027",
+      "name": "Swim4Dreams Open Water Festival 2027",
+      "date": "2027-07-22",
+      "endDate": "2027-07-25",
+      "city": "Călărași",
+      "location": "ALDIS Pontoon, Canalul Siderurgic, Călărași",
+      "country": "RO",
+      "type": "swimming",
+      "url": "https://www.72ore-swim4dreams.ro/en/program",
+      "description": "Фестиваль плавания на открытой воде 22–25 июля. Подробная программа 2027 года ожидается; часть регламента и расписания на сайте пока относится к сезону 2026.",
+      "verification": "manual",
+      "sources": [
+        {
+          "id": "swim4dreams-2027",
+          "name": "Swim4Dreams Open Water Festival 2027 · организатор / регистрация",
+          "url": "https://www.72ore-swim4dreams.ro/en/program",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ]
     },
@@ -5544,20 +6152,68 @@
           "id": "bucovina-utmb",
           "name": "Bucovina Ultra Rocks by UTMB · организатор",
           "url": "https://bucovina.utmb.world/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         },
         {
           "id": "bucovina-utmb",
           "name": "Bucovina · Four Summits",
           "url": "https://bucovina.utmb.world/races/FS100K",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         },
         {
           "id": "bucovina-utmb",
           "name": "Bucovina · Rumble Rock",
           "url": "https://bucovina.utmb.world/races/RR20M",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
+      ]
+    },
+    {
+      "id": "verified-tuzla-night-5k-2027",
+      "name": "Tuzlanska noćna petica 2027",
+      "date": "2027-07-31",
+      "endDate": "2027-07-31",
+      "city": "Tuzla",
+      "location": "Panonska jezera, Tuzla",
+      "country": "BA",
+      "type": "road",
+      "url": "https://ontime-timing.com/?p=3042",
+      "description": "Ночной забег на 5 км. Старт в 21:00, лимит 60 минут.",
+      "verification": "manual",
+      "sources": [
+        {
+          "id": "tuzla-night-5k-2027",
+          "name": "Tuzlanska noćna petica 2027 · организатор / регистрация",
+          "url": "https://ontime-timing.com/?p=3042",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        }
+      ],
+      "distances": [
+        5
+      ]
+    },
+    {
+      "id": "verified-sumarice-2027",
+      "name": "Trka kroz Šumarice 2027",
+      "date": "2027-08-22",
+      "endDate": "2027-08-22",
+      "city": "Kragujevac",
+      "location": "Šumarice, Kragujevac",
+      "country": "RS",
+      "type": "road",
+      "url": "https://myrace.rs/eventzs/2027-08-22-trka-kroz-sumarice/",
+      "description": "Забег на 5 км в Шумарице. Начало в 10:00.",
+      "verification": "manual",
+      "sources": [
+        {
+          "id": "sumarice-2027",
+          "name": "Trka kroz Šumarice 2027 · организатор / регистрация",
+          "url": "https://myrace.rs/eventzs/2027-08-22-trka-kroz-sumarice/",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        }
+      ],
+      "distances": [
+        5
       ]
     },
     {
@@ -5577,7 +6233,7 @@
           "id": "porecki-delfin-2027",
           "name": "26. Porečki delfin · организатор / регистрация",
           "url": "https://www.poreckidelfin.com/info",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -5604,8 +6260,40 @@
           "id": "gradac-night-2027",
           "name": "Gradac Night Trail · организатор / регистрация",
           "url": "https://trka.rs/events/963-gradac-night-trail/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
+      ]
+    },
+    {
+      "id": "verified-split-night-half-2027",
+      "name": "Split Night Half 2027",
+      "date": "2027-08-28",
+      "endDate": "2027-08-28",
+      "city": "Split",
+      "location": "Plaža Žnjan, Split",
+      "country": "HR",
+      "type": "road",
+      "url": "https://splitmarathon.com/split-night-half/",
+      "description": "Ночные забеги на 5, 10 и 21 км. Старт в 22:00 на пляже Жнян.",
+      "verification": "manual",
+      "sources": [
+        {
+          "id": "split-night-half-2027",
+          "name": "Split Night Half 2027 · организатор / регистрация",
+          "url": "https://splitmarathon.com/split-night-half/",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        },
+        {
+          "id": "split-night-half-2027",
+          "name": "Split Night Half 2027 · организатор / регистрация",
+          "url": "https://splitmarathon.com/",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        }
+      ],
+      "distances": [
+        5,
+        10,
+        21
       ]
     },
     {
@@ -5625,12 +6313,34 @@
           "id": "epic-zlatibor-2027",
           "name": "Serbia Epic Hero #4 Zlatibor · организатор / регистрация",
           "url": "https://trka.rs/events/979-serbia-epic-hero-4-zlatibor/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
         6
       ]
+    },
+    {
+      "id": "verified-blacklake-xtri-2027",
+      "name": "BLACKLAKE Xtreme Triathlon 2027",
+      "date": "2027-09-11",
+      "endDate": "2027-09-11",
+      "city": "Žabljak",
+      "location": "Crno jezero, Žabljak",
+      "country": "ME",
+      "type": "triathlon",
+      "url": "https://blackxtri.com/",
+      "description": "Экстремальный триатлон: 3,8 км плавания, 182 км велосипеда и 42,2 км бега. Старт в 04:30 на Чёрном озере; для части бегового этапа нужен сопровождающий бегун.",
+      "verification": "manual",
+      "sources": [
+        {
+          "id": "blacklake-xtri-2027",
+          "name": "BLACKLAKE Xtreme Triathlon 2027 · организатор / регистрация",
+          "url": "https://blackxtri.com/",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        }
+      ],
+      "shortName": "BLACKLAKE Xtri"
     },
     {
       "id": "verified-ironman-belgrade-2027",
@@ -5649,7 +6359,7 @@
           "id": "ironman-belgrade-2027",
           "name": "IRONMAN 70.3 Belgrade 2027 · официальный анонс / регистрация",
           "url": "https://www.ironman.com/races/im703-belgrade",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "shortName": "IRONMAN 70.3 Belgrade"
@@ -5657,21 +6367,21 @@
     {
       "id": "verified-julian-alps-utmb-2027",
       "name": "Julian Alps Trail Run by UTMB 2027",
-      "date": "2027-09-17",
+      "date": "2027-09-16",
       "endDate": "2027-09-19",
       "city": "Kranjska Gora",
       "location": "Kranjska Gora, Julian Alps",
       "country": "SI",
       "type": "trail",
       "url": "https://julianalps.utmb.world/registration",
-      "description": "Трейловый фестиваль 17–19 сентября по разделу Registration Overview. Центр и регистрация участников — Краньска-Гора. Открытие регистрации анонсировано на декабрь 2026; старые тарифы на странице относятся к предыдущему сезону.",
+      "description": "Трейловый фестиваль 16–19 сентября по обновлённому разделу Registration Overview. Центр — Краньска-Гора; расписание отдельных дистанций уточняйте у организатора. Открытие регистрации анонсировано на декабрь 2026.",
       "verification": "manual",
       "sources": [
         {
           "id": "julian-alps-utmb-2027",
           "name": "Julian Alps Trail Run by UTMB 2027 · организатор / регистрация",
           "url": "https://julianalps.utmb.world/registration",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -5700,13 +6410,13 @@
           "id": "ultraswim-greece-skopelos-2027",
           "name": "UltraSwim 33.3 Skopelos 2027 · организатор",
           "url": "https://ultraswim333.com/editions/greece-skopelos-2027",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         },
         {
           "id": "ultraswim-greece-skopelos-2027",
           "name": "UltraSwim 33.3 Skopelos 2027 · организатор",
           "url": "https://ultraswim333.com/events/greece",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -5731,7 +6441,7 @@
           "id": "business-run-belgrade-2027",
           "name": "Serbia Business Run & Walk — Beograd 2027 · организатор / регистрация",
           "url": "https://serbiabusinessrun.com/beograd/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -5755,7 +6465,7 @@
           "id": "divca-trail-2027",
           "name": "Divča Trail · организатор / регистрация",
           "url": "https://trka.rs/events/964-divca-trail/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ]
     },
@@ -5784,9 +6494,31 @@
           "id": "xwaters",
           "name": "X-WATERS · организатор",
           "url": "https://x-waters.com/events/montenegro/?lang=en",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ]
+    },
+    {
+      "id": "verified-triman-olympic-2027",
+      "name": "TRIMAN 51.5 Olympic Triathlon 2027",
+      "date": "2027-09-26",
+      "endDate": "2027-09-26",
+      "city": "Katerini",
+      "location": "Olympic Beach, Katerini",
+      "country": "GR",
+      "type": "triathlon",
+      "url": "https://triman.gr/triman-51-5/",
+      "description": "Олимпийский триатлон: 1,5 км плавания, 40 км велосипеда и 10 км бега. Индивидуальное участие и эстафета.",
+      "verification": "manual",
+      "sources": [
+        {
+          "id": "triman-olympic-2027",
+          "name": "TRIMAN 51.5 Olympic Triathlon 2027 · организатор / регистрация",
+          "url": "https://triman.gr/triman-51-5/",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        }
+      ],
+      "shortName": "TRIMAN 51.5"
     },
     {
       "id": "verified-ultraswim-montenegro-2027",
@@ -5805,13 +6537,13 @@
           "id": "ultraswim-montenegro-2027",
           "name": "UltraSwim 33.3 Montenegro 2027 · организатор",
           "url": "https://ultraswim333.com/editions/montenegro-2027",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         },
         {
           "id": "ultraswim-montenegro-2027",
           "name": "UltraSwim 33.3 Montenegro 2027 · организатор",
           "url": "https://ultraswim333.com/events/montenegro",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -5836,7 +6568,7 @@
           "id": "istria300-2027",
           "name": "Istria300 2027 · организатор / регистрация",
           "url": "https://www.istria300.com/i300/faq/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ]
     },
@@ -5857,19 +6589,19 @@
           "id": "skopje-marathon-2027",
           "name": "Wizz Air Skopje Marathon 2027 · организатор / регистрация",
           "url": "https://prijavi.skopskimaraton.mk/en/events/wizz-air-skopski-maraton-2027/register",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         },
         {
           "id": "skopje-marathon-2027",
           "name": "Wizz Air Skopje Marathon 2027 · организатор / регистрация",
           "url": "https://skopskimaraton.com.mk/en/marathon/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         },
         {
           "id": "skopje-marathon-2027",
           "name": "Wizz Air Skopje Marathon 2027 · организатор / регистрация",
           "url": "https://skopskimaraton.com.mk/uslovizaucestvo",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -5896,7 +6628,7 @@
           "id": "bucharest-marathon-2027",
           "name": "Raiffeisen Bank Bucharest Marathon 2027 · организатор / регистрация",
           "url": "https://bucharest-marathon.com/en/info-bim-2/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -5923,7 +6655,7 @@
           "id": "sofia-marathon-2027",
           "name": "Wizz Air Sofia Marathon 2027 · официальный анонс / регистрация",
           "url": "https://sofia2018.bg/2026/10/08/%D0%BE%D1%81%D0%B5%D0%BC-%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B8-%D0%BE%D1%82%D0%BA%D1%80%D0%B8%D0%B2%D0%B0%D1%82-43-%D1%82%D0%B8%D1%8F-wizz-air-sofia-marathon/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "shortName": "Sofia Marathon"
@@ -5945,7 +6677,7 @@
           "id": "epic-petrovaradin-night-2027",
           "name": "Serbia Epic Petrovaradin Night Trail · организатор / регистрация",
           "url": "https://trka.rs/events/974-serbia-epic-petrovaradin-night-trail/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -5969,7 +6701,7 @@
           "id": "ljubljana-marathon-2027",
           "name": "NLB 31. Ljubljana Marathon · организатор / регистрация",
           "url": "https://ljubljanamarathon.si/en/",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "distances": [
@@ -5989,23 +6721,49 @@
       "country": "HR",
       "type": "triathlon",
       "url": "https://www.ironman.com/im703-croatia",
-      "description": "Триатлон формата 70.3. Дата подтверждена организатором; доступность слотов проверяйте на официальной странице регистрации.",
+      "description": "Триатлон формата 70.3. По состоянию на 16.11.2026 организатор сообщает Registration Sold Out. Возможность появления дополнительных слотов уточняйте на официальном сайте.",
       "verification": "manual",
       "sources": [
         {
           "id": "ironman-porec-2027",
           "name": "Plava Laguna IRONMAN 70.3 Poreč 2027 · официальный анонс / регистрация",
           "url": "https://www.ironman.com/im703-croatia",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         },
         {
           "id": "ironman-porec-2027",
           "name": "Plava Laguna IRONMAN 70.3 Poreč 2027 · официальный анонс / регистрация",
           "url": "https://www.ironman.com/races/im703-croatia/register",
-          "checkedAt": "2026-11-03T19:56:24+00:00"
+          "checkedAt": "2026-11-16T08:16:07+00:00"
         }
       ],
       "shortName": "IRONMAN 70.3 Poreč"
+    },
+    {
+      "id": "verified-gledic-ultra-2027",
+      "name": "Gledić Ultra Trejl 2027",
+      "date": "2027-10-30",
+      "endDate": "2027-10-30",
+      "city": "Dulene",
+      "location": "Dulene, Kragujevac",
+      "country": "RS",
+      "type": "trail",
+      "url": "https://myrace.rs/eventzs/2027-10-30-gledic-ultra-trejl/",
+      "description": "Анонсированы дистанции 8, 22, 58 и более 100 км. Первый старт в 06:00; полное расписание и точная длина ультрадистанции будут опубликованы позже.",
+      "verification": "manual",
+      "sources": [
+        {
+          "id": "gledic-ultra-2027",
+          "name": "Gledić Ultra Trejl 2027 · организатор / регистрация",
+          "url": "https://myrace.rs/eventzs/2027-10-30-gledic-ultra-trejl/",
+          "checkedAt": "2026-11-16T08:16:07+00:00"
+        }
+      ],
+      "distances": [
+        8,
+        22,
+        58
+      ]
     }
   ]
 }
