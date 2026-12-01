@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-26T14:57:06+00:00",
+  "generatedAt": "2026-12-01T19:31:20+00:00",
   "coverage": "partial",
   "sources": [
     {
@@ -8,15 +8,15 @@
       "name": "Trke Srbija",
       "url": "https://trkesrbija.rs/kalendar",
       "status": "partial",
-      "fetchedAt": "2026-11-26T14:57:06+00:00",
-      "count": 322
+      "fetchedAt": "2026-12-01T19:31:20+00:00",
+      "count": 354
     },
     {
       "id": "trcanje",
       "name": "Trčanje.hr",
       "url": "https://www.trcanje.hr/kalendar-utrka/",
       "status": "ok",
-      "fetchedAt": "2026-11-26T14:57:06+00:00",
+      "fetchedAt": "2026-12-01T19:31:20+00:00",
       "count": 330
     },
     {
@@ -24,7 +24,7 @@
       "name": "Montenegro Running Calendar",
       "url": "https://runningkalender.vercel.app/",
       "status": "ok",
-      "fetchedAt": "2026-11-26T14:57:06+00:00",
+      "fetchedAt": "2026-12-01T19:31:20+00:00",
       "count": 29
     },
     {
@@ -963,16 +963,42 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         },
         {
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/b2run-zagreb",
-          "checkedAt": "2026-11-20T22:39:07+00:00"
+          "checkedAt": "2026-12-01T19:31:21+00:00"
         }
       ],
       "city": "Zagreb"
+    },
+    {
+      "id": "trkesrbija-ulicna-utrka-ruzicasti-listopad-2026",
+      "name": "Ulična utrka Ružičasti listopad 2026",
+      "date": "2026-10-01",
+      "endDate": "2026-10-01",
+      "location": "Trg kralja Tomislava, Livno",
+      "country": "BA",
+      "type": "road",
+      "url": "https://trkesrbija.rs/dogadjaji/ulicna-utrka-ruzicasti-listopad-2026",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/ulicna-utrka-ruzicasti-listopad-2026",
+          "checkedAt": "2026-12-01T19:31:21+00:00"
+        }
+      ],
+      "distances": [
+        3.5
+      ],
+      "coordinates": {
+        "latitude": 43.8258875,
+        "longitude": 17.0042355
+      },
+      "countryMethod": "coordinates-natural-earth"
     },
     {
       "id": "trcanje-8c04971d5980bf",
@@ -988,7 +1014,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -1008,7 +1034,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -1059,7 +1085,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/1-niski-polumaraton-2026",
-          "checkedAt": "2026-11-20T22:37:54+00:00"
+          "checkedAt": "2026-12-01T19:31:34+00:00"
         }
       ],
       "distances": [
@@ -1088,7 +1114,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/28-beogradski-ultramaraton-sri-cinmoj-trke-na-6-12-i-24-sata",
-          "checkedAt": "2026-11-20T22:37:52+00:00"
+          "checkedAt": "2026-12-01T19:31:34+00:00"
         }
       ],
       "distances": [],
@@ -1113,7 +1139,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -1133,7 +1159,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -1208,7 +1234,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/trka-oktobar-2026-kovin",
-          "checkedAt": "2026-11-20T22:37:54+00:00"
+          "checkedAt": "2026-12-01T19:31:34+00:00"
         }
       ],
       "distances": [
@@ -1280,7 +1306,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -1300,7 +1326,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/14-kragujevacki-polumaraton",
-          "checkedAt": "2026-11-20T22:37:53+00:00"
+          "checkedAt": "2026-12-01T19:31:34+00:00"
         },
         {
           "id": "trka",
@@ -1367,7 +1393,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -1387,7 +1413,7 @@
           "id": "montenegro",
           "name": "Montenegro Running Calendar",
           "url": "https://runningkalender.vercel.app/",
-          "checkedAt": "2026-11-20T22:39:26+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "description": "Дистанции по календарю: 10K",
@@ -1407,7 +1433,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "event",
@@ -1447,7 +1473,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -1467,7 +1493,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/petrovaradin-fortress-night-trail-serbia-epic-2026",
-          "checkedAt": "2026-11-20T22:38:29+00:00"
+          "checkedAt": "2026-12-01T19:31:48+00:00"
         }
       ],
       "distances": [
@@ -1494,7 +1520,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/spartan-race-hvar",
-          "checkedAt": "2026-11-20T22:37:51+00:00"
+          "checkedAt": "2026-12-01T19:31:33+00:00"
         }
       ],
       "distances": [
@@ -1525,7 +1551,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/1-green-gate-trail",
-          "checkedAt": "2026-11-20T22:37:51+00:00"
+          "checkedAt": "2026-12-01T19:31:33+00:00"
         },
         {
           "id": "trka",
@@ -1580,7 +1606,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/kostolacki-polumaraton-2026",
-          "checkedAt": "2026-11-20T22:37:59+00:00"
+          "checkedAt": "2026-12-01T19:31:33+00:00"
         }
       ],
       "distances": [
@@ -1608,7 +1634,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -1628,7 +1654,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/ocr-invictus-challenge-fruska-gora",
-          "checkedAt": "2026-11-20T22:37:52+00:00"
+          "checkedAt": "2026-12-01T19:31:33+00:00"
         }
       ],
       "distances": [
@@ -1677,7 +1703,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/subotica-trail-2026",
-          "checkedAt": "2026-11-20T22:37:51+00:00"
+          "checkedAt": "2026-12-01T19:31:33+00:00"
         },
         {
           "id": "psk-spartak",
@@ -1713,7 +1739,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/ultimate-ocr-70-avala-2026",
-          "checkedAt": "2026-11-20T22:37:52+00:00"
+          "checkedAt": "2026-12-01T19:31:33+00:00"
         },
         {
           "id": "trka",
@@ -1790,7 +1816,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -1810,7 +1836,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/34-novosadski-maraton",
-          "checkedAt": "2026-11-20T22:37:50+00:00"
+          "checkedAt": "2026-12-01T19:31:32+00:00"
         }
       ],
       "distances": [
@@ -1843,7 +1869,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/5-trka-lazaro-kardenasa",
-          "checkedAt": "2026-11-20T22:37:50+00:00"
+          "checkedAt": "2026-12-01T19:31:32+00:00"
         },
         {
           "id": "trka",
@@ -1895,6 +1921,34 @@
       "city": "Kotor / Dobrota"
     },
     {
+      "id": "trkesrbija-svilajnacki-polumaraton-2026",
+      "name": "Svilajnački polumaraton 2026",
+      "date": "2026-10-11",
+      "endDate": "2026-10-11",
+      "location": "Svilajnac",
+      "country": "RS",
+      "type": "road",
+      "url": "https://trkesrbija.rs/dogadjaji/svilajnacki-polumaraton-2026",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/svilajnacki-polumaraton-2026",
+          "checkedAt": "2026-12-01T19:31:32+00:00"
+        }
+      ],
+      "distances": [
+        5.275,
+        10.55,
+        21.1
+      ],
+      "coordinates": {
+        "latitude": 44.230594,
+        "longitude": 21.197872
+      },
+      "countryMethod": "coordinates-natural-earth"
+    },
+    {
       "id": "trcanje-0810a9e074e41b",
       "name": "Tamantura",
       "date": "2026-10-11",
@@ -1908,7 +1962,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -1928,7 +1982,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/11-sibenskih-deset-drazenova-cetvorka",
-          "checkedAt": "2026-11-20T22:38:01+00:00"
+          "checkedAt": "2026-12-01T19:31:37+00:00"
         }
       ],
       "distances": [
@@ -1958,7 +2012,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2001,7 +2055,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2041,7 +2095,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2061,7 +2115,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "event",
@@ -2081,7 +2135,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/trcimo-za-zivot",
-          "checkedAt": "2026-11-20T22:38:01+00:00"
+          "checkedAt": "2026-12-01T19:31:37+00:00"
         }
       ],
       "distances": [
@@ -2108,7 +2162,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2128,7 +2182,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/30-apatinski-dunavski-polumaraton",
-          "checkedAt": "2026-11-20T22:37:56+00:00"
+          "checkedAt": "2026-12-01T19:31:34+00:00"
         },
         {
           "id": "trka",
@@ -2164,7 +2218,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2184,7 +2238,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/kamenica-trejl-2026",
-          "checkedAt": "2026-11-20T22:37:56+00:00"
+          "checkedAt": "2026-12-01T19:31:35+00:00"
         }
       ],
       "distances": [
@@ -2233,10 +2287,14 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/povlen-trail-2026",
-          "checkedAt": "2026-11-20T22:37:56+00:00"
+          "checkedAt": "2026-12-01T19:31:35+00:00"
         }
       ],
-      "distances": [],
+      "distances": [
+        12,
+        16,
+        27
+      ],
       "coordinates": {
         "latitude": 44.1386094,
         "longitude": 19.7815703
@@ -2258,7 +2316,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2278,7 +2336,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2298,7 +2356,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/11-dame-trce-to-sam-ja",
-          "checkedAt": "2026-11-20T22:37:49+00:00"
+          "checkedAt": "2026-12-01T19:31:35+00:00"
         },
         {
           "id": "trka",
@@ -2332,7 +2390,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/4-salamander-trail-2026",
-          "checkedAt": "2026-11-20T22:37:57+00:00"
+          "checkedAt": "2026-12-01T19:31:35+00:00"
         }
       ],
       "distances": [
@@ -2360,7 +2418,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "event",
@@ -2380,7 +2438,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/87-tar-tan-maraton",
-          "checkedAt": "2026-11-20T22:37:57+00:00"
+          "checkedAt": "2026-12-01T19:31:35+00:00"
         }
       ],
       "distances": [
@@ -2409,7 +2467,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/apfel-arena-makarska-half-marathon",
-          "checkedAt": "2026-11-20T22:37:49+00:00"
+          "checkedAt": "2026-12-01T19:31:32+00:00"
         }
       ],
       "distances": [
@@ -2438,7 +2496,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2458,10 +2516,14 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/ovcar-2026",
-          "checkedAt": "2026-11-20T22:37:57+00:00"
+          "checkedAt": "2026-12-01T19:31:35+00:00"
         }
       ],
-      "distances": [],
+      "distances": [
+        18.5,
+        26.5,
+        33.4
+      ],
       "coordinates": {
         "latitude": 43.8993634,
         "longitude": 20.1876838
@@ -2483,7 +2545,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2503,14 +2565,14 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/viking-challenge-trail-2026",
-          "checkedAt": "2026-11-20T22:37:57+00:00"
+          "checkedAt": "2026-12-01T19:31:35+00:00"
         }
       ],
       "distances": [
         1,
         7,
         15,
-        22
+        24
       ],
       "coordinates": {
         "latitude": 45.16930051412437,
@@ -2533,7 +2595,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2574,7 +2636,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2595,7 +2657,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "event",
@@ -2636,30 +2698,33 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         },
         {
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/terme-sveti-martin-fundrace-2026",
-          "checkedAt": "2026-11-20T22:37:50+00:00"
+          "checkedAt": "2026-12-01T19:31:32+00:00"
         }
       ],
       "city": "Toplice Sveti Martin"
     },
     {
-      "id": "verified-gradska-liga-10k-2026",
-      "name": "Trka na 10 km — Gradska liga",
+      "id": "trkesrbija-trka-na-10km-gradska-liga-2026",
+      "name": "Trka na 10km – Gradska liga 2026",
       "date": "2026-10-28",
       "endDate": "2026-10-28",
-      "city": "Beograd",
-      "location": "Spomenik Večna vatra, Park Ušće, Beograd",
+      "location": "Spomenik Večna vatra (spomenik žrtvama NATO bombardovanja 1999), Ušće, Novi Beograd",
       "country": "RS",
       "type": "road",
-      "url": "https://trka.rs/events/956-trka-na-10km/",
-      "description": "Дата и место опубликованы организатором в trka.rs. Точную точку старта и программу проверяйте в карточке регистрации. По состоянию на 28.10.2026 регистрация в trka.rs закрыта.",
-      "verification": "manual",
+      "url": "https://trkesrbija.rs/dogadjaji/trka-na-10km-gradska-liga-2026",
       "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/trka-na-10km-gradska-liga-2026",
+          "checkedAt": "2026-12-01T19:31:31+00:00"
+        },
         {
           "id": "gradska-liga-10k-2026",
           "name": "Trka na 10 km — Gradska liga · организатор / регистрация",
@@ -2675,7 +2740,12 @@
       ],
       "distances": [
         10
-      ]
+      ],
+      "coordinates": {
+        "latitude": 44.820326,
+        "longitude": 20.4355362
+      },
+      "countryMethod": "coordinates-natural-earth"
     },
     {
       "id": "trcanje-1f378cafb3c3e4",
@@ -2691,7 +2761,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2711,7 +2781,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/6-ulicna-trka-ecka",
-          "checkedAt": "2026-11-20T22:37:49+00:00"
+          "checkedAt": "2026-12-01T19:31:31+00:00"
         },
         {
           "id": "trka",
@@ -2746,7 +2816,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/88-tar-tan-maraton",
-          "checkedAt": "2026-11-20T22:37:47+00:00"
+          "checkedAt": "2026-12-01T19:31:31+00:00"
         }
       ],
       "distances": [
@@ -2762,16 +2832,21 @@
       "needsReview": true
     },
     {
-      "id": "verified-ada-night-2026",
+      "id": "trkesrbija-ada-run-night-race",
       "name": "ADA RUN – NIGHT RACE",
       "date": "2026-10-31",
-      "endDate": "2026-11-01",
-      "location": "Ada Ciganlija, Beograd",
+      "endDate": "2026-10-31",
+      "location": "Ada Ciganlija, Beograd — kod restorana Druga Kuća (novobeogradska strana)",
       "country": "RS",
       "type": "road",
-      "url": "https://trka.rs/races/2335-ada-run-trka-zadovoljstva/",
-      "verification": "manual",
+      "url": "https://trkesrbija.rs/dogadjaji/ada-run-night-race",
       "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/ada-run-night-race",
+          "checkedAt": "2026-12-01T19:31:31+00:00"
+        },
         {
           "id": "trka",
           "name": "trka.rs",
@@ -2785,8 +2860,16 @@
           "checkedAt": "2026-10-30T22:03:34+00:00"
         }
       ],
-      "description": "Ночные забеги на Аде. Есть полумарафон и дистанция 5,7 км; ссылка открывает описание короткой дистанции. По состоянию на 28.10.2026 регистрация в trka.rs закрыта.",
-      "city": "Beograd"
+      "distances": [
+        5.7,
+        21
+      ],
+      "coordinates": {
+        "latitude": 44.7824138006011,
+        "longitude": 20.39109862837516
+      },
+      "countryMethod": "coordinates-natural-earth",
+      "needsReview": true
     },
     {
       "id": "trkesrbija-gledic-ultra-trejl-2026",
@@ -2802,13 +2885,13 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/gledic-ultra-trejl-2026",
-          "checkedAt": "2026-11-20T22:37:47+00:00"
+          "checkedAt": "2026-12-01T19:31:32+00:00"
         }
       ],
       "distances": [
         12,
         22,
-        55
+        58
       ],
       "coordinates": {
         "latitude": 43.8690375,
@@ -2831,7 +2914,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2851,7 +2934,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -2893,7 +2976,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/25-leskovacki-polumaraton",
-          "checkedAt": "2026-11-20T22:38:03+00:00"
+          "checkedAt": "2026-12-01T19:31:38+00:00"
         }
       ],
       "distances": [
@@ -2922,7 +3005,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/6-pazarski-polumaraton",
-          "checkedAt": "2026-11-20T22:38:02+00:00"
+          "checkedAt": "2026-12-01T19:31:38+00:00"
         },
         {
           "id": "trka",
@@ -2965,7 +3048,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3037,7 +3120,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3082,7 +3165,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3152,7 +3235,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         },
         {
           "id": "trcanje",
@@ -3183,7 +3266,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/obala-ultra-trail-2026",
-          "checkedAt": "2026-11-20T22:37:47+00:00"
+          "checkedAt": "2026-12-01T19:31:31+00:00"
         }
       ],
       "distances": [
@@ -3214,7 +3297,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3234,7 +3317,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/14-otvoreno-prvenstvo-fruske-gore-u-planinskom-trcanju",
-          "checkedAt": "2026-11-20T22:37:46+00:00"
+          "checkedAt": "2026-12-01T19:31:31+00:00"
         },
         {
           "id": "trka",
@@ -3257,6 +3340,33 @@
       "description": "По состоянию на 03.11.2026 регистрация в trka.rs закрыта."
     },
     {
+      "id": "trkesrbija-15-plavi-krug-oko-ade",
+      "name": "15. Plavi krug oko Ade",
+      "date": "2026-11-08",
+      "endDate": "2026-11-08",
+      "location": "Beograd",
+      "country": "RS",
+      "type": "road",
+      "url": "https://trkesrbija.rs/dogadjaji/15-plavi-krug-oko-ade",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/15-plavi-krug-oko-ade",
+          "checkedAt": "2026-12-01T19:31:31+00:00"
+        }
+      ],
+      "distances": [
+        7.7,
+        42.2
+      ],
+      "coordinates": {
+        "latitude": 44.787272,
+        "longitude": 20.400482
+      },
+      "countryMethod": "coordinates-natural-earth"
+    },
+    {
       "id": "trkesrbija-15-zagrebacki-nocni-cener",
       "name": "15. Zagrebački Noćni Cener",
       "date": "2026-11-08",
@@ -3270,13 +3380,13 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/15-zagrebacki-nocni-cener",
-          "checkedAt": "2026-11-20T22:37:46+00:00"
+          "checkedAt": "2026-12-01T19:31:31+00:00"
         },
         {
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "distances": [
@@ -3303,7 +3413,7 @@
           "id": "montenegro",
           "name": "Montenegro Running Calendar",
           "url": "https://runningkalender.vercel.app/",
-          "checkedAt": "2026-11-20T22:39:26+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         },
         {
           "id": "mamayer",
@@ -3335,7 +3445,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3380,7 +3490,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3400,7 +3510,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3498,7 +3608,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3518,7 +3628,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/7-sava-osiguranje-beogradski-polumaraton",
-          "checkedAt": "2026-11-20T22:37:55+00:00"
+          "checkedAt": "2026-12-01T19:31:34+00:00"
         },
         {
           "id": "belgrade-marathon",
@@ -3576,7 +3686,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3605,6 +3715,32 @@
       "linkKind": "calendar"
     },
     {
+      "id": "trkesrbija-lovcen-skyrace-2026",
+      "name": "Lovćen SkyRace 2026",
+      "date": "2026-11-28",
+      "endDate": "2026-11-28",
+      "location": "Gradska riva, Stari grad Kotor",
+      "country": "ME",
+      "type": "trail",
+      "url": "https://trkesrbija.rs/dogadjaji/lovcen-skyrace-2026",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/lovcen-skyrace-2026",
+          "checkedAt": "2026-12-01T19:31:26+00:00"
+        }
+      ],
+      "distances": [
+        30
+      ],
+      "coordinates": {
+        "latitude": 42.424838,
+        "longitude": 18.769613
+      },
+      "countryMethod": "coordinates-natural-earth"
+    },
+    {
       "id": "trkesrbija-13-krapinski-cener",
       "name": "13. Krapinski Cener",
       "date": "2026-11-29",
@@ -3618,13 +3754,13 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/13-krapinski-cener",
-          "checkedAt": "2026-11-20T22:37:40+00:00"
+          "checkedAt": "2026-12-01T19:31:29+00:00"
         },
         {
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "distances": [
@@ -3652,7 +3788,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/babe-trail",
-          "checkedAt": "2026-11-20T22:37:40+00:00"
+          "checkedAt": "2026-12-01T19:31:29+00:00"
         },
         {
           "id": "babe-trail-2026",
@@ -3684,7 +3820,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/zapad-fruske-gore-2026",
-          "checkedAt": "2026-11-20T22:37:40+00:00"
+          "checkedAt": "2026-12-01T19:31:29+00:00"
         },
         {
           "id": "vtl-grgurevci-2026",
@@ -3745,7 +3881,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3765,7 +3901,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/timok-run-za-lazu",
-          "checkedAt": "2026-11-20T22:37:40+00:00"
+          "checkedAt": "2026-12-01T19:31:28+00:00"
         },
         {
           "id": "timok-run-za-lazu-2026",
@@ -3784,32 +3920,6 @@
       "countryMethod": "coordinates-natural-earth"
     },
     {
-      "id": "trkesrbija-13-zagrepcanka-512",
-      "name": "13. Zagrepčanka 512",
-      "date": "2026-12-05",
-      "endDate": "2026-12-05",
-      "location": "Poslovna zgrada Zagrepčanka, Savska cesta 41, Zagreb",
-      "country": "HR",
-      "type": "road",
-      "url": "https://trkesrbija.rs/dogadjaji/13-zagrepcanka-512",
-      "sources": [
-        {
-          "id": "trkesrbija",
-          "name": "Trke Srbija",
-          "url": "https://trkesrbija.rs/dogadjaji/13-zagrepcanka-512",
-          "checkedAt": "2026-11-20T22:39:09+00:00"
-        }
-      ],
-      "distances": [],
-      "coordinates": {
-        "latitude": 45.79873,
-        "longitude": 15.96167
-      },
-      "countryMethod": "coordinates-natural-earth",
-      "city": "Zagreb",
-      "needsReview": true
-    },
-    {
       "id": "trcanje-6e1c907b41c522",
       "name": "6. Rudarski cener",
       "date": "2026-12-05",
@@ -3823,7 +3933,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3843,13 +3953,13 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/7-sibenik-half-marathon-runesco",
-          "checkedAt": "2026-11-20T22:39:06+00:00"
+          "checkedAt": "2026-12-01T19:31:55+00:00"
         },
         {
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "distances": [
@@ -3901,7 +4011,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3921,7 +4031,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3941,7 +4051,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -3961,7 +4071,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/10-memorijal-prof-dr-franja-fratric-24-zimski-polumaraton-sa-age-handicap-startom",
-          "checkedAt": "2026-11-20T22:37:39+00:00"
+          "checkedAt": "2026-12-01T19:31:28+00:00"
         }
       ],
       "distances": [
@@ -4013,7 +4123,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/27-trka-deda-mrazeva",
-          "checkedAt": "2026-11-20T22:37:39+00:00"
+          "checkedAt": "2026-12-01T19:31:28+00:00"
         }
       ],
       "distances": [],
@@ -4037,7 +4147,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/8-kolo-vtl-debeljaca-vetrenjaca-trejl",
-          "checkedAt": "2026-11-20T22:37:40+00:00"
+          "checkedAt": "2026-12-01T19:31:28+00:00"
         }
       ],
       "distances": [
@@ -4064,7 +4174,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/gucevo-winter-trail-2026",
-          "checkedAt": "2026-11-20T22:37:39+00:00"
+          "checkedAt": "2026-12-01T19:31:28+00:00"
         }
       ],
       "distances": [
@@ -4116,7 +4226,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -4136,12 +4246,17 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
+        },
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/13-zagrepcanka-512",
+          "checkedAt": "2026-12-01T19:31:29+00:00"
         }
       ],
       "linkKind": "event",
-      "city": "Zagreb",
-      "needsReview": true
+      "city": "Zagreb"
     },
     {
       "id": "trcanje-2e47d7e8d58747",
@@ -4157,7 +4272,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -4177,7 +4292,7 @@
           "id": "montenegro",
           "name": "Montenegro Running Calendar",
           "url": "https://runningkalender.vercel.app/",
-          "checkedAt": "2026-11-20T22:39:26+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         },
         {
           "id": "boka",
@@ -4209,7 +4324,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/14-reciklazni-maraton",
-          "checkedAt": "2026-11-20T22:37:43+00:00"
+          "checkedAt": "2026-12-01T19:31:29+00:00"
         }
       ],
       "distances": [
@@ -4263,11 +4378,37 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "event",
       "city": "Medvednica"
+    },
+    {
+      "id": "trkesrbija-8-bozicna-utrka-kotoriba",
+      "name": "8. Božićna utrka Kotoriba",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "location": "Glavna ulica, Kotoriba",
+      "country": "HR",
+      "type": "road",
+      "url": "https://trkesrbija.rs/dogadjaji/8-bozicna-utrka-kotoriba",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/8-bozicna-utrka-kotoriba",
+          "checkedAt": "2026-12-01T19:31:27+00:00"
+        }
+      ],
+      "distances": [
+        3.3
+      ],
+      "coordinates": {
+        "latitude": 46.363117,
+        "longitude": 16.800536
+      },
+      "countryMethod": "coordinates-natural-earth"
     },
     {
       "id": "verified-advent-sarajevo-2026",
@@ -4308,7 +4449,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -4328,11 +4469,38 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
       "city": "Zadar"
+    },
+    {
+      "id": "trkesrbija-ho-ho-advent-run-makarska",
+      "name": "Ho Ho Advent Run Makarska",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "location": "Riva – Veliki mul, Makarska",
+      "country": "HR",
+      "type": "road",
+      "url": "https://trkesrbija.rs/dogadjaji/ho-ho-advent-run-makarska",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/ho-ho-advent-run-makarska",
+          "checkedAt": "2026-12-01T19:31:27+00:00"
+        }
+      ],
+      "distances": [
+        5,
+        10
+      ],
+      "coordinates": {
+        "latitude": 43.293683,
+        "longitude": 17.019567
+      },
+      "countryMethod": "coordinates-natural-earth"
     },
     {
       "id": "trcanje-f1f84b44428d6b",
@@ -4348,7 +4516,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -4418,7 +4586,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/cudesna-suma-2026",
-          "checkedAt": "2026-11-20T22:38:10+00:00"
+          "checkedAt": "2026-12-01T19:31:41+00:00"
         }
       ],
       "distances": [
@@ -4447,7 +4615,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/1-nocni-trail-krsta-tibuzda",
-          "checkedAt": "2026-11-20T22:37:38+00:00"
+          "checkedAt": "2026-12-01T19:31:28+00:00"
         },
         {
           "id": "trka",
@@ -4483,7 +4651,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/4-resolution-run-kalemegdan",
-          "checkedAt": "2026-11-20T22:37:37+00:00"
+          "checkedAt": "2026-12-01T19:31:28+00:00"
         },
         {
           "id": "resolution-run-2026",
@@ -4503,8 +4671,8 @@
         11
       ],
       "coordinates": {
-        "latitude": 44.82339,
-        "longitude": 20.450875
+        "latitude": 44.820273,
+        "longitude": 20.451092
       },
       "countryMethod": "coordinates-natural-earth"
     },
@@ -4522,7 +4690,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/all-in-one-novogodisnja-trka-rcn",
-          "checkedAt": "2026-11-20T22:37:37+00:00"
+          "checkedAt": "2026-12-01T19:31:28+00:00"
         },
         {
           "id": "rcn-registration",
@@ -4559,7 +4727,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/dunavska-treking-stafeta-no-09-u-tunelu-u-sred-mraka-trazim-svoga-trejl-ortaka",
-          "checkedAt": "2026-11-20T22:37:38+00:00"
+          "checkedAt": "2026-12-01T19:31:28+00:00"
         }
       ],
       "distances": [
@@ -4576,7 +4744,7 @@
       "name": "3. Novogodišnji Mrazaton 2026",
       "date": "2026-12-27",
       "endDate": "2026-12-27",
-      "location": "Savsko šetalište, Beograd",
+      "location": "Savsko šetalište ispod Brankovog mosta, Karađorđeva (kod lifta za bicikliste), Beograd",
       "country": "RS",
       "type": "road",
       "url": "https://novogodisnjimrazaton.com/",
@@ -4585,7 +4753,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/3-novogodisnji-mrazaton-2026",
-          "checkedAt": "2026-11-20T22:39:04+00:00"
+          "checkedAt": "2026-12-01T19:31:25+00:00"
         },
         {
           "id": "mrazaton",
@@ -4599,14 +4767,41 @@
         10
       ],
       "coordinates": {
-        "latitude": 44.8225252,
-        "longitude": 20.4460347
+        "latitude": 44.822533,
+        "longitude": 20.446195
       },
       "countryMethod": "coordinates-natural-earth",
       "city": "Beograd",
       "shortName": "Новогодний Мразатон",
       "description": "Новогодние забеги на 5 и 10 км на Савской набережной. Старт обеих дистанций в 10:00. Регистрация до 17 декабря по сайту организатора.",
       "needsReview": false
+    },
+    {
+      "id": "trkesrbija-6-bihacka-novogodisnja-petica",
+      "name": "6. Bihaćka novogodišnja petica",
+      "date": "2026-12-27",
+      "endDate": "2026-12-27",
+      "location": "Zimski park (pješačka zona), centar grada, Bihać",
+      "country": "BA",
+      "type": "road",
+      "url": "https://trkesrbija.rs/dogadjaji/6-bihacka-novogodisnja-petica",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/6-bihacka-novogodisnja-petica",
+          "checkedAt": "2026-12-01T19:31:25+00:00"
+        }
+      ],
+      "distances": [
+        1.2,
+        5
+      ],
+      "coordinates": {
+        "latitude": 44.814189,
+        "longitude": 15.868596
+      },
+      "countryMethod": "coordinates-natural-earth"
     },
     {
       "id": "trkesrbija-7-winter-trail-race-na-fruskoj-gori",
@@ -4622,7 +4817,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/7-winter-trail-race-na-fruskoj-gori",
-          "checkedAt": "2026-11-20T22:39:05+00:00"
+          "checkedAt": "2026-12-01T19:31:25+00:00"
         }
       ],
       "distances": [
@@ -4650,7 +4845,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/8-christmas-run-powered-by-atletski-klub-fit",
-          "checkedAt": "2026-11-20T22:39:05+00:00"
+          "checkedAt": "2026-12-01T19:31:26+00:00"
         }
       ],
       "distances": [
@@ -4681,7 +4876,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -4701,7 +4896,7 @@
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "linkKind": "calendar",
@@ -4744,13 +4939,13 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/7-sylvester-zagreb-run",
-          "checkedAt": "2026-11-20T22:39:05+00:00"
+          "checkedAt": "2026-12-01T19:31:55+00:00"
         },
         {
           "id": "trcanje",
           "name": "Trčanje.hr",
           "url": "https://www.trcanje.hr/kalendar-utrka/",
-          "checkedAt": "2026-11-20T22:39:25+00:00"
+          "checkedAt": "2026-12-01T19:32:04+00:00"
         }
       ],
       "distances": [
@@ -4766,6 +4961,58 @@
       "city": "Zagreb"
     },
     {
+      "id": "trkesrbija-1-mostarska-novogodisnja-utrka-2027",
+      "name": "1. Mostarska novogodišnja utrka 2027",
+      "date": "2027-01-01",
+      "endDate": "2027-01-01",
+      "location": "Španski trg, Mostar",
+      "country": "BA",
+      "type": "road",
+      "url": "https://trkesrbija.rs/dogadjaji/1-mostarska-novogodisnja-utrka-2027",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/1-mostarska-novogodisnja-utrka-2027",
+          "checkedAt": "2026-12-01T19:31:25+00:00"
+        }
+      ],
+      "distances": [
+        5
+      ],
+      "coordinates": {
+        "latitude": 43.3435282,
+        "longitude": 17.8070274
+      },
+      "countryMethod": "coordinates-natural-earth"
+    },
+    {
+      "id": "trkesrbija-airun-utrka-na-1-milju",
+      "name": "aiRUN utrka na 1 milju",
+      "date": "2027-01-01",
+      "endDate": "2027-01-01",
+      "location": "Riječki gat, Pula",
+      "country": "HR",
+      "type": "road",
+      "url": "https://trkesrbija.rs/dogadjaji/airun-utrka-na-1-milju",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/airun-utrka-na-1-milju",
+          "checkedAt": "2026-12-01T19:31:25+00:00"
+        }
+      ],
+      "distances": [
+        1.6
+      ],
+      "coordinates": {
+        "latitude": 44.874815,
+        "longitude": 13.847117
+      },
+      "countryMethod": "coordinates-natural-earth"
+    },
+    {
       "id": "trkesrbija-bozicna-brdska-kros-trka-bbkt-2027",
       "name": "Božićna brdska kros trka (BBKT) 2027",
       "date": "2027-01-10",
@@ -4779,7 +5026,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/bozicna-brdska-kros-trka-bbkt-2027",
-          "checkedAt": "2026-11-20T22:37:45+00:00"
+          "checkedAt": "2026-12-01T19:31:31+00:00"
         }
       ],
       "distances": [
@@ -4834,7 +5081,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/sidski-novogodisnji-maraton-2027",
-          "checkedAt": "2026-11-20T22:37:57+00:00"
+          "checkedAt": "2026-12-01T19:31:35+00:00"
         }
       ],
       "distances": [
@@ -4884,7 +5131,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/23-atletski-polumaraton-maslenica-2027",
-          "checkedAt": "2026-11-20T22:37:42+00:00"
+          "checkedAt": "2026-12-01T19:31:29+00:00"
         }
       ],
       "distances": [
@@ -4921,18 +5168,21 @@
       "shortName": "Cholomon Ice Swimming"
     },
     {
-      "id": "verified-zimska-humanitarna-5ica-2027",
+      "id": "trkesrbija-4-zimska-humanitarna-5ica",
       "name": "4. zimska humanitarna 5ica",
       "date": "2027-01-31",
       "endDate": "2027-01-31",
-      "city": "Odžaci",
-      "location": "Kanal DTD, Odžaci",
+      "location": "Gornji bent kanala DTD, Odžaci",
       "country": "RS",
       "type": "road",
-      "url": "https://trka.rs/events/998-4-zimska-humanitarna-5ica/",
-      "description": "Благотворительный забег на 5 км и детский старт 100 м у канала DTD. Время старта уточняйте у организатора.",
-      "verification": "manual",
+      "url": "https://trkesrbija.rs/dogadjaji/4-zimska-humanitarna-5ica",
       "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/4-zimska-humanitarna-5ica",
+          "checkedAt": "2026-12-01T19:31:27+00:00"
+        },
         {
           "id": "trka-zimska-5ica-2027",
           "name": "trka.rs · анонс организатора",
@@ -4941,9 +5191,14 @@
         }
       ],
       "distances": [
-        0.1,
+        0.3,
         5
-      ]
+      ],
+      "coordinates": {
+        "latitude": 45.505866,
+        "longitude": 19.259736
+      },
+      "countryMethod": "coordinates-natural-earth"
     },
     {
       "id": "trkesrbija-zagreb-winter-classic-5k-10k",
@@ -4959,7 +5214,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/zagreb-winter-classic-5k-10k",
-          "checkedAt": "2026-11-20T22:39:03+00:00"
+          "checkedAt": "2026-12-01T19:31:27+00:00"
         }
       ],
       "distances": [
@@ -4987,7 +5242,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/10-zimski-nocni-polumaraton",
-          "checkedAt": "2026-11-20T22:37:43+00:00"
+          "checkedAt": "2026-12-01T19:31:30+00:00"
         },
         {
           "id": "zimski-night-half-2027",
@@ -5027,7 +5282,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/10-hervis-zimske-varazdinske-utrke",
-          "checkedAt": "2026-11-20T22:39:03+00:00"
+          "checkedAt": "2026-12-01T19:31:55+00:00"
         }
       ],
       "distances": [
@@ -5057,7 +5312,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/10-slavonska-trka",
-          "checkedAt": "2026-11-20T22:39:02+00:00"
+          "checkedAt": "2026-12-01T19:31:55+00:00"
         }
       ],
       "distances": [
@@ -5118,6 +5373,33 @@
       "shortName": "Split Marathon"
     },
     {
+      "id": "trkesrbija-7-jablanicki-polumaraton-2027",
+      "name": "7. Jablanički polumaraton 2027",
+      "date": "2027-02-20",
+      "endDate": "2027-02-20",
+      "location": "Plato Muzeja „Bitka za ranjenike na Neretvi“, Jablanica",
+      "country": "BA",
+      "type": "road",
+      "url": "https://trkesrbija.rs/dogadjaji/7-jablanicki-polumaraton-2027",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/7-jablanicki-polumaraton-2027",
+          "checkedAt": "2026-12-01T19:31:25+00:00"
+        }
+      ],
+      "distances": [
+        5,
+        21.1
+      ],
+      "coordinates": {
+        "latitude": 43.6544263,
+        "longitude": 17.7606832
+      },
+      "countryMethod": "coordinates-natural-earth"
+    },
+    {
       "id": "trkesrbija-love-run-beograd-2027",
       "name": "Love Run Beograd 2027",
       "date": "2027-02-21",
@@ -5131,7 +5413,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/love-run-beograd-2027",
-          "checkedAt": "2026-11-20T22:37:45+00:00"
+          "checkedAt": "2026-12-01T19:31:30+00:00"
         },
         {
           "id": "love-run-belgrade-2027",
@@ -5151,8 +5433,61 @@
         10
       ],
       "coordinates": {
-        "latitude": 44.820258,
-        "longitude": 20.437102
+        "latitude": 44.820267,
+        "longitude": 20.435563
+      },
+      "countryMethod": "coordinates-natural-earth"
+    },
+    {
+      "id": "trkesrbija-1-zenska-trka-novi-sad",
+      "name": "1. Ženska trka Novi Sad",
+      "date": "2027-03-06",
+      "endDate": "2027-03-06",
+      "location": "Nasip pored Kanala DTD, sportski tereni kod raskrsnice Primorske i Omladinske ulice, Novi Sad",
+      "country": "RS",
+      "type": "road",
+      "url": "https://trkesrbija.rs/dogadjaji/1-zenska-trka-novi-sad",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/1-zenska-trka-novi-sad",
+          "checkedAt": "2026-12-01T19:31:27+00:00"
+        }
+      ],
+      "distances": [
+        5
+      ],
+      "coordinates": {
+        "latitude": 45.284302,
+        "longitude": 19.8214
+      },
+      "countryMethod": "coordinates-natural-earth"
+    },
+    {
+      "id": "trkesrbija-10-polojska-ultra",
+      "name": "10. Polojska ultra",
+      "date": "2027-03-06",
+      "endDate": "2027-03-06",
+      "location": "Slavonski Brod",
+      "country": "HR",
+      "type": "road",
+      "url": "https://trkesrbija.rs/dogadjaji/10-polojska-ultra",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/10-polojska-ultra",
+          "checkedAt": "2026-12-01T19:31:27+00:00"
+        }
+      ],
+      "distances": [
+        50,
+        100
+      ],
+      "coordinates": {
+        "latitude": 45.1584339,
+        "longitude": 18.0125553
       },
       "countryMethod": "coordinates-natural-earth"
     },
@@ -5191,7 +5526,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/it09-ko-je-smestio-zeki-trejleru",
-          "checkedAt": "2026-11-20T22:37:37+00:00"
+          "checkedAt": "2026-12-01T19:31:26+00:00"
         },
         {
           "id": "it09-jarkovci-2027",
@@ -5218,6 +5553,35 @@
       "countryMethod": "coordinates-natural-earth"
     },
     {
+      "id": "trkesrbija-krali-marko-trails-2027",
+      "name": "Krali Marko Trails 2027",
+      "date": "2027-03-07",
+      "endDate": "2027-03-07",
+      "location": "OŠ „Blaže Koneski“, ul. Borka Lopač, Varoš, Prilep",
+      "country": "MK",
+      "type": "trail",
+      "url": "https://trkesrbija.rs/dogadjaji/krali-marko-trails-2027",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/krali-marko-trails-2027",
+          "checkedAt": "2026-12-01T19:31:25+00:00"
+        }
+      ],
+      "distances": [
+        11.7,
+        23.3,
+        39.3,
+        56.5
+      ],
+      "coordinates": {
+        "latitude": 41.3569144,
+        "longitude": 21.5359772
+      },
+      "countryMethod": "coordinates-natural-earth"
+    },
+    {
       "id": "trkesrbija-trka-jezera-tikvara",
       "name": "Trka Jezera Tikvara",
       "date": "2027-03-07",
@@ -5231,7 +5595,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/trka-jezera-tikvara",
-          "checkedAt": "2026-11-20T22:37:38+00:00"
+          "checkedAt": "2026-12-01T19:31:25+00:00"
         }
       ],
       "distances": [
@@ -5239,8 +5603,8 @@
         10
       ],
       "coordinates": {
-        "latitude": 45.2346914,
-        "longitude": 19.3829514
+        "latitude": 45.236824,
+        "longitude": 19.383153
       },
       "countryMethod": "coordinates-natural-earth"
     },
@@ -5258,7 +5622,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/avala-trail-2027",
-          "checkedAt": "2026-11-20T22:38:04+00:00"
+          "checkedAt": "2026-12-01T19:31:38+00:00"
         }
       ],
       "distances": [
@@ -5315,7 +5679,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/12-krusevacki-polumaraton",
-          "checkedAt": "2026-11-20T22:38:25+00:00"
+          "checkedAt": "2026-12-01T19:31:47+00:00"
         }
       ],
       "distances": [
@@ -5356,6 +5720,30 @@
         42.195
       ],
       "shortName": "Sri Chinmoy Skopje"
+    },
+    {
+      "id": "trkesrbija-halfyard-ultra-svetomartinska-mura",
+      "name": "HalfYard Ultra Svetomartinska Mura",
+      "date": "2027-03-20",
+      "endDate": "2027-03-20",
+      "location": "Mlinarska kuća, Žabnik, Sveti Martin na Muri",
+      "country": "HR",
+      "type": "road",
+      "url": "https://trkesrbija.rs/dogadjaji/halfyard-ultra-svetomartinska-mura",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/halfyard-ultra-svetomartinska-mura",
+          "checkedAt": "2026-12-01T19:31:27+00:00"
+        }
+      ],
+      "distances": [],
+      "coordinates": {
+        "latitude": 46.525623,
+        "longitude": 16.376217
+      },
+      "countryMethod": "coordinates-natural-earth"
     },
     {
       "id": "verified-plava-laguna-half-2027",
@@ -5417,7 +5805,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/34-novosadski-polumaraton-2027",
-          "checkedAt": "2026-11-20T22:37:36+00:00"
+          "checkedAt": "2026-12-01T19:31:28+00:00"
         }
       ],
       "distances": [
@@ -5446,7 +5834,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/10-becejska-desetka",
-          "checkedAt": "2026-11-20T22:37:43+00:00"
+          "checkedAt": "2026-12-01T19:31:29+00:00"
         },
         {
           "id": "becejska-desetka-2027",
@@ -5579,18 +5967,21 @@
       ]
     },
     {
-      "id": "verified-ostroski-half-2027",
+      "id": "trkesrbija-10-ostroski-polumaraton",
       "name": "10. Ostroški polumaraton",
       "date": "2027-04-11",
       "endDate": "2027-04-11",
-      "city": "Nikšić",
-      "location": "Nikšić",
+      "location": "Trg Šaka Petrovića (ispred Hrama Sv. Vasilija Ostroškog), Nikšić",
       "country": "ME",
       "type": "road",
-      "url": "https://trka.rs/events/954-10-ostro%C5%A1ki-polumaraton/",
-      "description": "Дата и место опубликованы организатором в trka.rs. Точную точку старта и программу проверяйте в карточке регистрации.",
-      "verification": "manual",
+      "url": "https://trkesrbija.rs/dogadjaji/10-ostroski-polumaraton",
       "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/10-ostroski-polumaraton",
+          "checkedAt": "2026-12-01T19:31:27+00:00"
+        },
         {
           "id": "ostroski-half-2027",
           "name": "10. Ostroški polumaraton · организатор / регистрация",
@@ -5601,7 +5992,12 @@
       "distances": [
         9,
         21.1
-      ]
+      ],
+      "coordinates": {
+        "latitude": 42.77042356070086,
+        "longitude": 18.95062208738153
+      },
+      "countryMethod": "coordinates-natural-earth"
     },
     {
       "id": "trkesrbija-rovinj-run-popolana",
@@ -5617,7 +6013,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/rovinj-run-popolana",
-          "checkedAt": "2026-11-20T22:39:21+00:00"
+          "checkedAt": "2026-12-01T19:31:27+00:00"
         }
       ],
       "distances": [
@@ -5646,7 +6042,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/40-powerade-beogradski-maraton",
-          "checkedAt": "2026-11-20T22:38:03+00:00"
+          "checkedAt": "2026-12-01T19:31:38+00:00"
         },
         {
           "id": "belgrade-marathon",
@@ -5689,7 +6085,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/50-fruskogorski-maraton-2027",
-          "checkedAt": "2026-11-20T22:37:45+00:00"
+          "checkedAt": "2026-12-01T19:31:31+00:00"
         },
         {
           "id": "fruskogorski-maraton-2027",
@@ -5816,6 +6212,32 @@
       "linkKind": "calendar"
     },
     {
+      "id": "trkesrbija-2-banjaluka-5k",
+      "name": "2. Banjaluka 5k",
+      "date": "2027-04-25",
+      "endDate": "2027-04-25",
+      "location": "Trg Krajine (park Petra Kočića), Banja Luka",
+      "country": "BA",
+      "type": "road",
+      "url": "https://trkesrbija.rs/dogadjaji/2-banjaluka-5k",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/2-banjaluka-5k",
+          "checkedAt": "2026-12-01T19:31:25+00:00"
+        }
+      ],
+      "distances": [
+        5
+      ],
+      "coordinates": {
+        "latitude": 44.7699502,
+        "longitude": 17.189019
+      },
+      "countryMethod": "coordinates-natural-earth"
+    },
+    {
       "id": "verified-jablanik-trail-2027",
       "name": "Jablanik Trail",
       "date": "2027-04-25",
@@ -5888,7 +6310,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/3-tornik-race",
-          "checkedAt": "2026-11-20T22:37:45+00:00"
+          "checkedAt": "2026-12-01T19:31:30+00:00"
         },
         {
           "id": "tornik-race-2027",
@@ -5996,7 +6418,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/ugrin-run-2027",
-          "checkedAt": "2026-11-20T22:37:43+00:00"
+          "checkedAt": "2026-12-01T19:31:30+00:00"
         },
         {
           "id": "ugrin-run-2027",
@@ -6022,6 +6444,37 @@
       "countryMethod": "coordinates-natural-earth"
     },
     {
+      "id": "trkesrbija-tour-de-hvar-2027",
+      "name": "Tour de Hvar 2027",
+      "date": "2027-05-14",
+      "endDate": "2027-05-16",
+      "location": "Hvar",
+      "country": "HR",
+      "type": "trail",
+      "url": "https://trkesrbija.rs/dogadjaji/tour-de-hvar-2027",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/tour-de-hvar-2027",
+          "checkedAt": "2026-12-01T19:31:26+00:00"
+        }
+      ],
+      "distances": [
+        2.5,
+        7.5,
+        15,
+        23,
+        53,
+        102
+      ],
+      "coordinates": {
+        "latitude": 43.179777,
+        "longitude": 16.440152
+      },
+      "countryMethod": "coordinates-natural-earth"
+    },
+    {
       "id": "trkesrbija-dragutin-tomasevic-2027",
       "name": "Dragutin Tomašević 2027",
       "date": "2027-05-15",
@@ -6035,7 +6488,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/dragutin-tomasevic-2027",
-          "checkedAt": "2026-11-20T22:37:40+00:00"
+          "checkedAt": "2026-12-01T19:31:26+00:00"
         },
         {
           "id": "dragutin-tomasevic-2027",
@@ -6099,7 +6552,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/2-tibuzde-trail",
-          "checkedAt": "2026-11-20T22:37:45+00:00"
+          "checkedAt": "2026-12-01T19:31:30+00:00"
         },
         {
           "id": "trka",
@@ -6184,7 +6637,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/3-mokra-gora-trail",
-          "checkedAt": "2026-11-20T22:38:22+00:00"
+          "checkedAt": "2026-12-01T19:31:46+00:00"
         }
       ],
       "distances": [
@@ -6244,7 +6697,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/2-sencanski-polumaraton",
-          "checkedAt": "2026-11-20T22:37:43+00:00"
+          "checkedAt": "2026-12-01T19:31:30+00:00"
         },
         {
           "id": "sencanski-half-2027",
@@ -6389,7 +6842,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/tara-ultra-trail-2027",
-          "checkedAt": "2026-11-20T22:37:37+00:00"
+          "checkedAt": "2026-12-01T19:31:28+00:00"
         },
         {
           "id": "tara-ultra-trail-2027",
@@ -6510,18 +6963,48 @@
       ]
     },
     {
-      "id": "verified-epic-mionica-2027",
-      "name": "Serbia Epic Hero #2 Mionica",
+      "id": "trkesrbija-ck10-cakovecki-nocni-cener-2027",
+      "name": "ČK10 - Čakovečki noćni cener 2027.",
+      "date": "2027-06-21",
+      "endDate": "2027-06-21",
+      "location": "Zrinsko-Frankopanska 1, Čakovec",
+      "country": "HR",
+      "type": "road",
+      "url": "https://trkesrbija.rs/dogadjaji/ck10-cakovecki-nocni-cener-2027",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/ck10-cakovecki-nocni-cener-2027",
+          "checkedAt": "2026-12-01T19:31:26+00:00"
+        }
+      ],
+      "distances": [
+        4.95,
+        10
+      ],
+      "coordinates": {
+        "latitude": 46.390749,
+        "longitude": 16.432339
+      },
+      "countryMethod": "coordinates-natural-earth"
+    },
+    {
+      "id": "trkesrbija-serbia-epic-hero-2-mionica-2027",
+      "name": "Serbia Epic Hero #2 Mionica 2027",
       "date": "2027-06-26",
-      "endDate": "2027-06-27",
-      "city": "Mionica",
+      "endDate": "2027-06-26",
       "location": "Mionica",
       "country": "RS",
       "type": "trail",
-      "url": "https://trka.rs/events/975-serbia-epic-hero-2-mionica/",
-      "description": "Дата и место опубликованы организатором в trka.rs. Точную точку старта и программу проверяйте в карточке регистрации.",
-      "verification": "manual",
+      "url": "https://trkesrbija.rs/dogadjaji/serbia-epic-hero-2-mionica-2027",
       "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/serbia-epic-hero-2-mionica-2027",
+          "checkedAt": "2026-12-01T19:31:27+00:00"
+        },
         {
           "id": "epic-mionica-2027",
           "name": "Serbia Epic Hero #2 Mionica · организатор / регистрация",
@@ -6531,7 +7014,13 @@
       ],
       "distances": [
         6
-      ]
+      ],
+      "coordinates": {
+        "latitude": 44.2527087,
+        "longitude": 20.0828005
+      },
+      "countryMethod": "coordinates-natural-earth",
+      "needsReview": true
     },
     {
       "id": "verified-durmitor-100k-2027",
@@ -6595,6 +7084,36 @@
       ]
     },
     {
+      "id": "trkesrbija-durmitor-trail-run-2027",
+      "name": "Durmitor Trail Run 2027",
+      "date": "2027-07-03",
+      "endDate": "2027-07-04",
+      "location": "Mojkovac",
+      "country": "ME",
+      "type": "trail",
+      "url": "https://trkesrbija.rs/dogadjaji/durmitor-trail-run-2027",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/durmitor-trail-run-2027",
+          "checkedAt": "2026-12-01T19:31:25+00:00"
+        }
+      ],
+      "distances": [
+        8.2,
+        13.6,
+        21,
+        47,
+        102
+      ],
+      "coordinates": {
+        "latitude": 43.155053,
+        "longitude": 19.120866
+      },
+      "countryMethod": "coordinates-natural-earth"
+    },
+    {
       "id": "trkesrbija-jadovnicki-ultramaraton-2027",
       "name": "Jadovnički ultramaraton 2027",
       "date": "2027-07-10",
@@ -6608,7 +7127,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/jadovnicki-ultramaraton-2027",
-          "checkedAt": "2026-11-20T22:37:36+00:00"
+          "checkedAt": "2026-12-01T19:31:27+00:00"
         }
       ],
       "distances": [
@@ -6769,7 +7288,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/10-suboticki-polumaraton",
-          "checkedAt": "2026-11-20T22:37:43+00:00"
+          "checkedAt": "2026-12-01T19:31:30+00:00"
         }
       ],
       "distances": [
@@ -6862,6 +7381,33 @@
         10,
         21
       ]
+    },
+    {
+      "id": "trkesrbija-10-ramski-polumaraton-2027",
+      "name": "10. Ramski polumaraton 2027",
+      "date": "2027-08-29",
+      "endDate": "2027-08-29",
+      "location": "Poluostrvo Šćit, Prozor-Rama",
+      "country": "BA",
+      "type": "road",
+      "url": "https://trkesrbija.rs/dogadjaji/10-ramski-polumaraton-2027",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/10-ramski-polumaraton-2027",
+          "checkedAt": "2026-12-01T19:31:24+00:00"
+        }
+      ],
+      "distances": [
+        5,
+        21.1
+      ],
+      "coordinates": {
+        "latitude": 43.805893,
+        "longitude": 17.5304434
+      },
+      "countryMethod": "coordinates-natural-earth"
     },
     {
       "id": "verified-epic-zlatibor-2027",
@@ -7003,6 +7549,35 @@
       "shortName": "UltraSwim Skopelos"
     },
     {
+      "id": "trkesrbija-9-pula-marathon",
+      "name": "9. Pula Marathon",
+      "date": "2027-09-18",
+      "endDate": "2027-09-19",
+      "location": "Amfiteatarska ulica (ispred Arene), Pula",
+      "country": "HR",
+      "type": "road",
+      "url": "https://trkesrbija.rs/dogadjaji/9-pula-marathon",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/9-pula-marathon",
+          "checkedAt": "2026-12-01T19:31:26+00:00"
+        }
+      ],
+      "distances": [
+        5,
+        5.99,
+        10,
+        21.1
+      ],
+      "coordinates": {
+        "latitude": 44.884496,
+        "longitude": 13.881051
+      },
+      "countryMethod": "coordinates-natural-earth"
+    },
+    {
       "id": "verified-business-run-belgrade-2027",
       "name": "Serbia Business Run & Walk — Beograd 2027",
       "date": "2027-09-23",
@@ -7077,6 +7652,33 @@
       ]
     },
     {
+      "id": "trkesrbija-14-zadarhalf-triatlon",
+      "name": "14. Zadarhalf triatlon",
+      "date": "2027-09-26",
+      "endDate": "2027-09-26",
+      "location": "Zaton Holiday Resort, Zaton (Nin)",
+      "country": "HR",
+      "type": "triathlon",
+      "url": "https://trkesrbija.rs/dogadjaji/14-zadarhalf-triatlon",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/14-zadarhalf-triatlon",
+          "checkedAt": "2026-12-01T19:31:26+00:00"
+        }
+      ],
+      "distances": [
+        45.5,
+        113
+      ],
+      "coordinates": {
+        "latitude": 44.233888,
+        "longitude": 15.168847
+      },
+      "countryMethod": "coordinates-natural-earth"
+    },
+    {
       "id": "verified-triman-olympic-2027",
       "name": "TRIMAN 51.5 Olympic Triathlon 2027",
       "date": "2027-09-26",
@@ -7128,6 +7730,32 @@
         33.3
       ],
       "shortName": "UltraSwim Montenegro"
+    },
+    {
+      "id": "trkesrbija-3-medjunarodna-utrka-sanska-petica",
+      "name": "3. Međunarodna utrka Sanska petica",
+      "date": "2027-10-02",
+      "endDate": "2027-10-02",
+      "location": "Gradski most, centar, Sanski Most",
+      "country": "BA",
+      "type": "road",
+      "url": "https://trkesrbija.rs/dogadjaji/3-medjunarodna-utrka-sanska-petica",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/3-medjunarodna-utrka-sanska-petica",
+          "checkedAt": "2026-12-01T19:31:24+00:00"
+        }
+      ],
+      "distances": [
+        5
+      ],
+      "coordinates": {
+        "latitude": 44.7646512,
+        "longitude": 16.6638908
+      },
+      "countryMethod": "coordinates-natural-earth"
     },
     {
       "id": "verified-istria300-2027",
@@ -7252,7 +7880,7 @@
           "id": "trkesrbija",
           "name": "Trke Srbija",
           "url": "https://trkesrbija.rs/dogadjaji/serbia-epic-petrovaradin-night-trail-2027",
-          "checkedAt": "2026-11-20T22:37:44+00:00"
+          "checkedAt": "2026-12-01T19:31:30+00:00"
         },
         {
           "id": "epic-petrovaradin-night-2027",
@@ -7324,6 +7952,34 @@
         }
       ],
       "shortName": "IRONMAN 70.3 Poreč"
+    },
+    {
+      "id": "trkesrbija-12-sibenskih-deset-drazenova-cetvorka",
+      "name": "12. Šibenskih deset & Draženova četvorka",
+      "date": "2027-10-22",
+      "endDate": "2027-10-23",
+      "location": "Park Šubićevac (Pub 022), Šibenik",
+      "country": "HR",
+      "type": "road",
+      "url": "https://trkesrbija.rs/dogadjaji/12-sibenskih-deset-drazenova-cetvorka",
+      "sources": [
+        {
+          "id": "trkesrbija",
+          "name": "Trke Srbija",
+          "url": "https://trkesrbija.rs/dogadjaji/12-sibenskih-deset-drazenova-cetvorka",
+          "checkedAt": "2026-12-01T19:31:26+00:00"
+        }
+      ],
+      "distances": [
+        1.609,
+        4,
+        10
+      ],
+      "coordinates": {
+        "latitude": 43.7411745,
+        "longitude": 15.8985074
+      },
+      "countryMethod": "coordinates-natural-earth"
     },
     {
       "id": "verified-gledic-ultra-2027",
